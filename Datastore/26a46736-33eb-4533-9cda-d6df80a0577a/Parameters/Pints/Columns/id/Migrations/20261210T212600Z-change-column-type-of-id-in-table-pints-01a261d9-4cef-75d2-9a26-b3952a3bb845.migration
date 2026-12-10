@@ -1,0 +1,9 @@
+{
+  "revisionId": "01a261d9-4cef-75d2-9a26-b3952a3bb845",
+  "tableName": "01a261cd-0d6d-711d-8f92-320c4282ecbd",
+  "created": "2026-12-10T21:26:00Z",
+  "upSql": "SET @constraint_name = (\n    SELECT CONSTRAINT_NAME \n    FROM information_schema.KEY_COLUMN_USAGE \n    WHERE TABLE_SCHEMA = DATABASE() \n      AND TABLE_NAME = \u002701a261cd-0d6d-711d-8f92-320c4282ecbd\u0027 \n      AND COLUMN_NAME = \u0027id\u0027 \n      AND REFERENCED_TABLE_NAME IS NOT NULL\n    LIMIT 1\n);\n\nSET @sql = IF(@constraint_name IS NOT NULL,\n    CONCAT(\u0027ALTER TABLE \u006001a261cd-0d6d-711d-8f92-320c4282ecbd\u0060 DROP FOREIGN KEY \u0060\u0027, @constraint_name, \u0027\u0060\u0027),\n    \u0027SELECT \u0027\u0027No foreign key constraint found\u0027\u0027 AS message\u0027\n);\n\nPREPARE stmt FROM @sql;\nEXECUTE stmt;\nDEALLOCATE PREPARE stmt;\nALTER TABLE \u006001a261cd-0d6d-711d-8f92-320c4282ecbd\u0060 MODIFY \u0060id\u0060 UUID(16)  NULL;\n",
+  "upFriendlyName": "Change column type of \u0060id\u0060 in table \u0060Pints\u0060",
+  "downSql": "ALTER TABLE \u006001a261cd-0d6d-711d-8f92-320c4282ecbd\u0060 MODIFY \u0060id\u0060 UUID(16) NULL;",
+  "downFriendlyName": "Revert column type change of \u0060id\u0060 in table \u0060Pints\u0060"
+}

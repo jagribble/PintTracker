@@ -1,0 +1,8 @@
+{
+  "name": "created",
+  "columns": {
+    "created": "Ascending"
+  },
+  "unique": false,
+  "type": "BTree"
+}

@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "id": "08df5703-c1b1-45f1-8ec0-103e89ba44b7",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "appId": "6b1b17f9684a5b4e2a0ca585",
+    "roleIds": [
+      "08df5703-bd97-409f-8f31-e04ac5c4ca35"
+    ],
+    "workspaceId": "6190c860-3f0b-4a7b-a53d-4a295670a753",
+    "resourceId": "08df5703-c1b1-45f1-8ec0-103e89ba44b7",
+    "name": "Authenticated users"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "after": "personId",
+  "column": {
+    "id": "01a261cc-fae3-7642-a8a5-8a7dafaf373d.name",
+    "name": "name",
+    "label": "Name"
+  }
+}

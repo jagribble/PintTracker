@@ -1,0 +1,16 @@
+{
+  "key": "name",
+  "after": "updated",
+  "column": {
+    "name": "name",
+    "label": "Name",
+    "type": "string",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": true,
+      "dataType": "VarChar",
+      "length": 30
+    }
+  }
+}

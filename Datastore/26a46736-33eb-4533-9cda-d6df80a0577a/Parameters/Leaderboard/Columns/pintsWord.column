@@ -1,0 +1,8 @@
+{
+  "after": "pints",
+  "column": {
+    "name": "pintsWord",
+    "value": "IF(COUNT($$01a261cd-0d6d-711d-8f92-320c4282ecbd.id$$) = 1, \u0027pint\u0027, \u0027pints\u0027)",
+    "label": "Pints word"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "id": "26a46736-33eb-4533-9cda-d6df80a0577a",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "2.0.0"
+  },
+  "content": {
+    "uuid": "26a46736-33eb-4533-9cda-d6df80a0577a",
+    "description": "Drinkers and the pints they have had",
+    "datastoreType": "Internal",
+    "workspaceId": "6190c860-3f0b-4a7b-a53d-4a295670a753",
+    "resourceId": "26a46736-33eb-4533-9cda-d6df80a0577a",
+    "name": "Pint Tracker"
+  }
+}

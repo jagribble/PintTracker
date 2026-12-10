@@ -1,0 +1,7 @@
+{
+  "column": {
+    "name": "drinkers",
+    "value": "COUNT(DISTINCT $$01a261cc-fae3-7642-a8a5-8a7dafaf373d.id$$)",
+    "label": "Drinkers"
+  }
+}

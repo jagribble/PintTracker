@@ -1,0 +1,16 @@
+{
+  "key": "personId",
+  "after": "updated",
+  "column": {
+    "name": "personId",
+    "label": "Person id",
+    "type": "string",
+    "isPrimaryKey": false,
+    "constraints": {
+      "isUnique": false,
+      "isNotNull": false,
+      "dataType": "VarChar",
+      "length": 36
+    }
+  }
+}

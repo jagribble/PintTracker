@@ -1,0 +1,17 @@
+{
+  "datastoreId": "26a46736-33eb-4533-9cda-d6df80a0577a",
+  "uuid": "01a261cd-82df-7425-8846-05b8b06f5427",
+  "key": "Leaderboard",
+  "type": "View",
+  "view": {
+    "uuid": "b8a730d4-8d87-4810-af19-33cd103db059",
+    "name": "Leaderboard",
+    "tableId": "01a261cc-fae3-7642-a8a5-8a7dafaf373d",
+    "groupBy": [
+      {
+        "value": "$$01a261cc-fae3-7642-a8a5-8a7dafaf373d.id$$"
+      }
+    ],
+    "having": null
+  }
+}

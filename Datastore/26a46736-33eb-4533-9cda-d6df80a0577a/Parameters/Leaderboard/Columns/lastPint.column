@@ -1,0 +1,8 @@
+{
+  "after": "lead",
+  "column": {
+    "name": "lastPint",
+    "value": "MAX($$01a261cd-0d6d-711d-8f92-320c4282ecbd.created$$)",
+    "label": "Last pint"
+  }
+}

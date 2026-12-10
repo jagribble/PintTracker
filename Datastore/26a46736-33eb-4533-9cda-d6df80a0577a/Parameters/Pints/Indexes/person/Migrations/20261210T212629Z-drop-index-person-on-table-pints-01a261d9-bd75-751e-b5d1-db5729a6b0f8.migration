@@ -1,0 +1,9 @@
+{
+  "revisionId": "01a261d9-bd75-751e-b5d1-db5729a6b0f8",
+  "tableName": "01a261cd-0d6d-711d-8f92-320c4282ecbd",
+  "created": "2026-12-10T21:26:29Z",
+  "upSql": "DROP INDEX IF EXISTS \u0060person\u0060 ON \u006001a261cd-0d6d-711d-8f92-320c4282ecbd\u0060;",
+  "upFriendlyName": "Drop index \u0060person\u0060 on table \u0060Pints\u0060",
+  "downSql": "CREATE INDEX \u0060person\u0060 ON \u006001a261cd-0d6d-711d-8f92-320c4282ecbd\u0060 (\u0060person\u0060 ASC) USING BTREE;",
+  "downFriendlyName": "Add index \u0060person\u0060 to table \u0060Pints\u0060"
+}

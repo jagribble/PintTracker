@@ -1,0 +1,8 @@
+{
+  "after": "totalPints",
+  "column": {
+    "name": "lastLabel",
+    "value": "IFNULL(SUBSTRING(MAX(CONCAT(DATE_FORMAT($$01a261cd-0d6d-711d-8f92-320c4282ecbd.created$$,\u0027%Y%m%d%H%i%s\u0027),$$01a261cc-fae3-7642-a8a5-8a7dafaf373d.name$$,\u0027, \u0027,DATE_FORMAT($$01a261cd-0d6d-711d-8f92-320c4282ecbd.created$$,\u0027%H:%i\u0027))),15),\u0027None yet\u0027)",
+    "label": "Last label"
+  }
+}

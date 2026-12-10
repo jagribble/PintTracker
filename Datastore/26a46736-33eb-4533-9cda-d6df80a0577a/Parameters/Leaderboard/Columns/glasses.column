@@ -1,0 +1,8 @@
+{
+  "after": "lastPint",
+  "column": {
+    "name": "glasses",
+    "value": "IF(COUNT($$01a261cd-0d6d-711d-8f92-320c4282ecbd.id$$) = 0, \u0027Still dry\u0027, CONCAT(REPEAT(\u0027\uD83C\uDF7A\u0027, LEAST(COUNT($$01a261cd-0d6d-711d-8f92-320c4282ecbd.id$$), 30)), IF(COUNT($$01a261cd-0d6d-711d-8f92-320c4282ecbd.id$$) \u003E 30, CONCAT(\u0027 \u002B\u0027, COUNT($$01a261cd-0d6d-711d-8f92-320c4282ecbd.id$$) - 30), \u0027\u0027)))",
+    "label": "Glasses"
+  }
+}

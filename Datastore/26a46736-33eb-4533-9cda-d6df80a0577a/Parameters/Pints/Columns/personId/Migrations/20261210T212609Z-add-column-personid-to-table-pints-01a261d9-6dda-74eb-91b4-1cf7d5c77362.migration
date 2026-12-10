@@ -1,0 +1,9 @@
+{
+  "revisionId": "01a261d9-6dda-74eb-91b4-1cf7d5c77362",
+  "tableName": "01a261cd-0d6d-711d-8f92-320c4282ecbd",
+  "created": "2026-12-10T21:26:09Z",
+  "upSql": "ALTER TABLE \u006001a261cd-0d6d-711d-8f92-320c4282ecbd\u0060 ADD COLUMN IF NOT EXISTS \u0060personId\u0060 VARCHAR(36) CHARACTER SET utf8mb4 NULL;\n",
+  "upFriendlyName": "Add column \u0060personId\u0060 to table \u0060Pints\u0060",
+  "downSql": "ALTER TABLE \u006001a261cd-0d6d-711d-8f92-320c4282ecbd\u0060 DROP COLUMN IF EXISTS \u0060personId\u0060;",
+  "downFriendlyName": "Drop column \u0060personId\u0060 from table \u0060Pints\u0060"
+}

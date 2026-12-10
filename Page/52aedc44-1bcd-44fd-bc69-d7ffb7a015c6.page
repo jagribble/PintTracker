@@ -1,0 +1,4090 @@
+{
+  "metadata": {
+    "id": "52aedc44-1bcd-44fd-bc69-d7ffb7a015c6",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "pageId": "52aedc44-1bcd-44fd-bc69-d7ffb7a015c6",
+    "dashBoardId": "6b1b17f9684a5b4e2a0ca585",
+    "title": "Home",
+    "layout": {
+      "version": "2",
+      "rootComponentId": "41ff8259-26f7-5d59-a736-746a205978fe",
+      "components": {
+        "41ff8259-26f7-5d59-a736-746a205978fe": {
+          "definitionId": "@tocabot/app/page-root",
+          "events": {
+            "nodes": [
+              {
+                "category": "event",
+                "nodeId": "ad0b0a65-c7c6-5ea8-bed8-fe8b3a7380ca",
+                "key": "onInit",
+                "label": "Page mounted",
+                "name": "Page mounted",
+                "position": [
+                  2,
+                  4
+                ],
+                "outputs": [],
+                "map": {}
+              },
+              {
+                "chunkId": "65e1983aa660d35a24cc0a17",
+                "type": "web",
+                "category": "action",
+                "definitionId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
+                "nodeId": "be209da2-3667-5821-b786-c011a4e54ff3",
+                "key": "set_in_page_value",
+                "label": "Set In Page Value",
+                "name": "Set In Page Value",
+                "inputs": [
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "Persistent",
+                        "value": "Persistent"
+                      },
+                      {
+                        "label": "Session",
+                        "value": "Session"
+                      },
+                      {
+                        "label": "Temporary",
+                        "value": "Temporary"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "storage",
+                    "label": "Storage",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "key",
+                    "label": "Key",
+                    "type": "IPV"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  },
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "String",
+                        "value": "String"
+                      },
+                      {
+                        "label": "Number",
+                        "value": "Number"
+                      },
+                      {
+                        "label": "Boolean",
+                        "value": "Boolean"
+                      },
+                      {
+                        "label": "List",
+                        "value": "Array"
+                      },
+                      {
+                        "label": "Any",
+                        "value": "Any"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "type",
+                    "label": "Type",
+                    "type": "String"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "storage": "Session",
+                  "key": "pt_name",
+                  "value": "",
+                  "type": "String"
+                },
+                "position": [
+                  8,
+                  4
+                ]
+              },
+              {
+                "chunkId": "65e1983aa660d35a24cc0a17",
+                "type": "web",
+                "category": "action",
+                "definitionId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
+                "nodeId": "068fbda7-26f6-5492-89da-659b0ad90779",
+                "key": "set_in_page_value",
+                "label": "Set In Page Value",
+                "name": "Set In Page Value",
+                "inputs": [
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "Persistent",
+                        "value": "Persistent"
+                      },
+                      {
+                        "label": "Session",
+                        "value": "Session"
+                      },
+                      {
+                        "label": "Temporary",
+                        "value": "Temporary"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "storage",
+                    "label": "Storage",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "key",
+                    "label": "Key",
+                    "type": "IPV"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  },
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "String",
+                        "value": "String"
+                      },
+                      {
+                        "label": "Number",
+                        "value": "Number"
+                      },
+                      {
+                        "label": "Boolean",
+                        "value": "Boolean"
+                      },
+                      {
+                        "label": "List",
+                        "value": "Array"
+                      },
+                      {
+                        "label": "Any",
+                        "value": "Any"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "type",
+                    "label": "Type",
+                    "type": "String"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "storage": "Session",
+                  "key": "pt_note",
+                  "value": "",
+                  "type": "String"
+                },
+                "position": [
+                  14,
+                  4
+                ]
+              },
+              {
+                "chunkId": "65e1983aa660d35a24cc0a17",
+                "type": "web",
+                "category": "action",
+                "definitionId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
+                "nodeId": "d003263b-f118-5aa9-a6ce-59fb61134c26",
+                "key": "set_in_page_value",
+                "label": "Set In Page Value",
+                "name": "Set In Page Value",
+                "inputs": [
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "Persistent",
+                        "value": "Persistent"
+                      },
+                      {
+                        "label": "Session",
+                        "value": "Session"
+                      },
+                      {
+                        "label": "Temporary",
+                        "value": "Temporary"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "storage",
+                    "label": "Storage",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "key",
+                    "label": "Key",
+                    "type": "IPV"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  },
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "String",
+                        "value": "String"
+                      },
+                      {
+                        "label": "Number",
+                        "value": "Number"
+                      },
+                      {
+                        "label": "Boolean",
+                        "value": "Boolean"
+                      },
+                      {
+                        "label": "List",
+                        "value": "Array"
+                      },
+                      {
+                        "label": "Any",
+                        "value": "Any"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "type",
+                    "label": "Type",
+                    "type": "String"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "storage": "Session",
+                  "key": "pt_armed",
+                  "value": "",
+                  "type": "String"
+                },
+                "position": [
+                  20,
+                  4
+                ]
+              }
+            ],
+            "links": [
+              {
+                "id": "98d2893e-2dbc-5214-82d7-bfc396469d44",
+                "from": "ad0b0a65-c7c6-5ea8-bed8-fe8b3a7380ca",
+                "to": "be209da2-3667-5821-b786-c011a4e54ff3"
+              },
+              {
+                "id": "ccf5a550-b3ac-5c38-a5f2-227771d01744",
+                "from": "be209da2-3667-5821-b786-c011a4e54ff3",
+                "to": "068fbda7-26f6-5492-89da-659b0ad90779"
+              },
+              {
+                "id": "9bb7fcbf-18e0-5512-bcc5-a99baf848d7e",
+                "from": "068fbda7-26f6-5492-89da-659b0ad90779",
+                "to": "d003263b-f118-5aa9-a6ce-59fb61134c26"
+              }
+            ]
+          },
+          "id": "41ff8259-26f7-5d59-a736-746a205978fe",
+          "options": {},
+          "slots": {
+            "root": [
+              "0587afe8-fcb1-5e13-8300-3f98fe5d2634"
+            ]
+          },
+          "classes": {
+            "root": []
+          }
+        },
+        "8162e487-42c8-5791-bb6a-f1b3a7ad0043": {
+          "definitionId": "c338ab55-aec8-4543-8257-1dc690f7f2ff",
+          "id": "8162e487-42c8-5791-bb6a-f1b3a7ad0043",
+          "name": "App stylesheet",
+          "options": {
+            "html": "\u003Cstyle\u003E@import url(\u0027https://fonts.googleapis.com/css2?family=Alfa\u002BSlab\u002BOne\u0026family=Figtree:wght@400;600;800\u0026family=Mountains\u002Bof\u002BChristmas:wght@700\u0026display=swap\u0027);\n.pt-app {\n  --pt-tile:#0f3b2e; --pt-deep:#0a2a21; --pt-line:#1d5443; --pt-cream:#f3e9d2; --pt-muted:#9dbcab;\n  --pt-warn:#ffb199; --pt-red:#c8203a; --pt-red-deep:#8a1126; --pt-gold:#f5c451; --pt-snow:#fffaf0;\n  --pt-festive:\u0022Mountains of Christmas\u0022,\u0022Alfa Slab One\u0022,Georgia,serif;\n  --pt-display:\u0022Alfa Slab One\u0022,\u0022Rockwell\u0022,Georgia,serif;\n  --pt-body:\u0022Figtree\u0022,system-ui,-apple-system,\u0022Segoe UI\u0022,sans-serif;\n  position:relative; overflow:hidden;\n  background:var(--pt-deep) radial-gradient(ellipse at 50% 0,#17503c 0,var(--pt-deep) 70%) no-repeat;\n  color:var(--pt-cream); font-family:var(--pt-body) !important; font-size:16px; line-height:1.4;\n}\nbody { background:#0a2a21; }\n.pt-app .DraftEditor-root, .pt-app .DraftEditor-root * { font-family:inherit !important; color:inherit; line-height:inherit; }\n.pt-app button { text-transform:none !important; font-family:var(--pt-body) !important; letter-spacing:0 !important; }\n@keyframes pt-twinkle { from { opacity:1; } to { opacity:.55; } }\n@keyframes pt-pop { 0% { transform:translateY(-14px) scale(1.3); opacity:0; } 100% { transform:none; opacity:1; } }\n.pt-lights { position:relative; z-index:1; height:26px; border-top:2px solid #06180f;\n  background-image:\n    radial-gradient(circle at 12px 9px,#ff4d5e 5px,transparent 6px),\n    radial-gradient(circle at 36px 12px,#f5c451 5px,transparent 6px),\n    radial-gradient(circle at 60px 9px,#6fe39a 5px,transparent 6px),\n    radial-gradient(circle at 84px 12px,#7cc4ff 5px,transparent 6px);\n  background-size:96px 26px; background-repeat:repeat-x; }\n@media (prefers-reduced-motion:no-preference) {\n  .pt-lights { animation:pt-twinkle 1.4s ease-in-out infinite alternate; }\n}\n.pt-main { position:relative; z-index:1; padding:24px 16px 56px; box-sizing:border-box; }\n.pt-title { font-family:var(--pt-festive) !important; font-weight:700; line-height:.95; color:var(--pt-gold);\n  text-shadow:0 3px 0 var(--pt-red-deep); font-size:clamp(2.6rem,12vw,4rem); }\n.pt-title span { font-size:clamp(2.6rem,12vw,4rem) !important; font-weight:700; }\n.pt-board { background:var(--pt-tile); border:2px solid var(--pt-line); border-radius:6px; }\n.pt-tile { padding:10px 12px; box-sizing:border-box; }\n.pt-board \u003E div \u002B div \u003E .pt-tile { border-left:2px solid var(--pt-line); }\n.pt-tile-label { font-weight:800; letter-spacing:.12em; color:var(--pt-muted); }\n.pt-tile-label span { font-weight:800; }\n.pt-tile-value { font-family:var(--pt-display) !important; line-height:1.1; font-variant-numeric:tabular-nums; }\n.pt-tile-small { font-weight:800; padding-top:5px; overflow-wrap:anywhere; line-height:1.1; }\n.pt-tile-small span { font-weight:800; }\n.pt-muted { color:var(--pt-muted); }\n.pt-dot { width:9px; height:9px; min-height:9px; border-radius:50%; background:#6fe39a; box-shadow:0 0 0 4px rgba(111,227,154,.18); }\n.pt-note { color:var(--pt-warn); margin-top:-10px; min-height:1.2em; }\n/* add form */\n.pt-field \u003E div { background:var(--pt-tile); border-radius:6px; }\n.pt-field input { color:var(--pt-cream) !important; font-weight:600; font-family:var(--pt-body) !important; font-size:16px; }\n.pt-field fieldset { border:2px solid var(--pt-line) !important; border-radius:6px; }\n.pt-field:focus-within fieldset { border-color:var(--pt-cream) !important; }\n.pt-field label { color:var(--pt-muted) !important; font-family:var(--pt-body) !important; }\nbutton.pt-add { align-self:stretch; }\nbutton.pt-add { background:var(--pt-cream) !important; color:var(--pt-deep) !important;\n  font-weight:800; font-size:16px; border-radius:6px; padding:12px 16px; height:100%; white-space:nowrap; }\n/* list */\n.pt-list { counter-reset:pt-rank; }\n.pt-card { counter-increment:pt-rank; display:grid !important; grid-template-columns:auto 1fr auto; gap:4px 12px !important;\n  align-items:center; background:var(--pt-tile); border:2px solid var(--pt-line); border-radius:6px; padding:12px;\n  margin-bottom:10px; box-sizing:border-box; }\n.pt-rank { width:1.6em; min-height:1.6em; text-align:center; font-family:var(--pt-display); font-size:1.1rem; color:var(--pt-muted); }\n.pt-rank::before { content:counter(pt-rank); font-variant-numeric:tabular-nums; }\ndiv:has(\u003E div \u003E .pt-card):first-child .pt-star { display:block; }\ndiv:has(\u003E div \u003E .pt-card):first-child .pt-rank:has(.pt-star)::before { content:none; }\ndiv:has(\u003E div \u003E .pt-card):first-child .pt-card:has(.pt-star) { border-color:var(--pt-gold); }\n.pt-star { display:none; color:var(--pt-gold); font-family:var(--pt-display) !important; }\n.pt-name { font-weight:800; overflow-wrap:anywhere; }\n.pt-name span { font-weight:800; }\n.pt-count-num { font-family:var(--pt-display) !important; color:var(--pt-cream); line-height:1.2; }\nbutton.pt-pour { background:var(--pt-red) !important; color:var(--pt-snow) !important;\n  border-bottom:4px solid var(--pt-red-deep); border-radius:6px; padding:12px 16px; font-weight:800; font-size:1.05rem;\n  white-space:nowrap; touch-action:manipulation; }\nbutton.pt-pour:active { transform:translateY(2px); border-bottom-width:2px; }\n.pt-glasses, .pt-tools { grid-column:2 / -1; }\n.pt-glasses { min-height:26px; letter-spacing:1px; color:var(--pt-muted); overflow-wrap:anywhere; }\n\nbutton.pt-link { background:none !important; padding:6px 0; min-width:0; font-size:.85rem;\n  font-weight:400; color:var(--pt-muted) !important; text-decoration:underline; text-underline-offset:3px; }\nbutton.pt-sure { color:var(--pt-warn) !important; font-weight:800; }\n.pt-link-off { color:var(--pt-muted); opacity:.4; padding:6px 0; }\n.pt-empty { border:2px dashed var(--pt-line); border-radius:6px; background:var(--pt-tile); padding:28px 16px; text-align:center; }\n.pt-empty-title { color:var(--pt-cream); font-weight:800; }\n.pt-empty-title span { font-weight:800; }\n.pt-footer { opacity:.8; }\n@media (max-width:400px) { button.pt-pour { padding:12px; } }\n\u003C/style\u003E"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {
+            "display": "none"
+          }
+        },
+        "7c3ad485-b308-59b8-a783-b50f3018c946": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "7c3ad485-b308-59b8-a783-b50f3018c946",
+          "name": "Fairy lights",
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": []
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-lights"
+            ]
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "26px"
+          }
+        },
+        "684bbf56-33f9-59b8-a23b-460118ad3f1f": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "684bbf56-33f9-59b8-a23b-460118ad3f1f",
+          "name": "Title",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022Christmas pint tracker\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 22, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_64px\u0022}], \u0022entityRanges\u0022: [], \u0022data\u0022: {}}], \u0022entityMap\u0022: {}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "684bbf56-33f9-59b8-a23b-460118ad3f1f_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-title"
+            ]
+          },
+          "viewports": {
+            "enabled": true,
+            "xs": {
+              "visible": true,
+              "options": {},
+              "style": {},
+              "slots": {},
+              "slotProps": {},
+              "classes": {
+                "root": {}
+              }
+            }
+          }
+        },
+        "d88efc3e-adff-5817-a2bd-bee44852ec98": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "d88efc3e-adff-5817-a2bd-bee44852ec98",
+          "name": "Tile totalPints label",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022PINTS\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 5, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_11px\u0022}], \u0022entityRanges\u0022: [], \u0022data\u0022: {}}], \u0022entityMap\u0022: {}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "d88efc3e-adff-5817-a2bd-bee44852ec98_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-tile-label"
+            ]
+          }
+        },
+        "d3914338-ce22-50a0-b97e-8d5f0e0dcbc9": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "d3914338-ce22-50a0-b97e-8d5f0e0dcbc9",
+          "name": "Tile totalPints value",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022totalPints\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 10, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_24px\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 10, \u0022key\u0022: 0}], \u0022data\u0022: {}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u00225cadb2d9-2d3c-498b-b464-8f9eff8c5dd5\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022totalPints\u0022, \u0022kind\u0022: \u0022String\u0022, \u0022tableName\u0022: \u0022Totals\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "d3914338-ce22-50a0-b97e-8d5f0e0dcbc9_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-tile-value"
+            ]
+          }
+        },
+        "9a98d16f-36ef-578f-8001-0c25ca44f5c4": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "9a98d16f-36ef-578f-8001-0c25ca44f5c4",
+          "name": "Tile totalPints",
+          "options": {
+            "spaceBetween": 0.5,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "d88efc3e-adff-5817-a2bd-bee44852ec98",
+              "d3914338-ce22-50a0-b97e-8d5f0e0dcbc9"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-tile"
+            ]
+          },
+          "style": {
+            "flex": "1 1 0",
+            "minWidth": "0"
+          }
+        },
+        "ba394d87-0462-541a-98fd-c70821d517c5": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "ba394d87-0462-541a-98fd-c70821d517c5",
+          "name": "Tile drinkers label",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022DRINKERS\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 8, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_11px\u0022}], \u0022entityRanges\u0022: [], \u0022data\u0022: {}}], \u0022entityMap\u0022: {}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "ba394d87-0462-541a-98fd-c70821d517c5_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-tile-label"
+            ]
+          }
+        },
+        "161d87a8-bbd7-5d11-a67d-b442729e9c4b": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "161d87a8-bbd7-5d11-a67d-b442729e9c4b",
+          "name": "Tile drinkers value",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022drinkers\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 8, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_24px\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 8, \u0022key\u0022: 0}], \u0022data\u0022: {}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u00225cadb2d9-2d3c-498b-b464-8f9eff8c5dd5\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022drinkers\u0022, \u0022kind\u0022: \u0022String\u0022, \u0022tableName\u0022: \u0022Totals\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "161d87a8-bbd7-5d11-a67d-b442729e9c4b_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-tile-value"
+            ]
+          }
+        },
+        "fa4056df-f884-59da-9d80-c2dc0c202e06": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "fa4056df-f884-59da-9d80-c2dc0c202e06",
+          "name": "Tile drinkers",
+          "options": {
+            "spaceBetween": 0.5,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "ba394d87-0462-541a-98fd-c70821d517c5",
+              "161d87a8-bbd7-5d11-a67d-b442729e9c4b"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-tile"
+            ]
+          },
+          "style": {
+            "flex": "1 1 0",
+            "minWidth": "0"
+          }
+        },
+        "051236af-2672-5015-a9be-1435d2ab6be5": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "051236af-2672-5015-a9be-1435d2ab6be5",
+          "name": "Tile lastLabel label",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022LAST PINT\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 9, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_11px\u0022}], \u0022entityRanges\u0022: [], \u0022data\u0022: {}}], \u0022entityMap\u0022: {}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "051236af-2672-5015-a9be-1435d2ab6be5_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-tile-label"
+            ]
+          }
+        },
+        "7fcc2b20-3336-5490-8412-57448aa53f69": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "7fcc2b20-3336-5490-8412-57448aa53f69",
+          "name": "Tile lastLabel value",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022lastLabel\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 9, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_17px\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 9, \u0022key\u0022: 0}], \u0022data\u0022: {}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u00225cadb2d9-2d3c-498b-b464-8f9eff8c5dd5\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022lastLabel\u0022, \u0022kind\u0022: \u0022String\u0022, \u0022tableName\u0022: \u0022Totals\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "7fcc2b20-3336-5490-8412-57448aa53f69_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-tile-small"
+            ]
+          }
+        },
+        "1fc4c585-cf97-5180-87be-eed3131da183": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "1fc4c585-cf97-5180-87be-eed3131da183",
+          "name": "Tile lastLabel",
+          "options": {
+            "spaceBetween": 0.5,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "051236af-2672-5015-a9be-1435d2ab6be5",
+              "7fcc2b20-3336-5490-8412-57448aa53f69"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-tile"
+            ]
+          },
+          "style": {
+            "flex": "1 1 0",
+            "minWidth": "0"
+          }
+        },
+        "8aecef47-dc29-58ce-9497-46fc5e34ba15": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "8aecef47-dc29-58ce-9497-46fc5e34ba15",
+          "name": "Scoreboard",
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 0,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "9a98d16f-36ef-578f-8001-0c25ca44f5c4",
+              "fa4056df-f884-59da-9d80-c2dc0c202e06",
+              "1fc4c585-cf97-5180-87be-eed3131da183"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-board"
+            ]
+          }
+        },
+        "5c4d4617-7ee0-576c-9aad-61ebebcb84af": {
+          "definitionId": "0579aaff-8a98-477c-99b9-8e7b385d486f",
+          "id": "5c4d4617-7ee0-576c-9aad-61ebebcb84af",
+          "name": "Scoreboard data",
+          "options": {
+            "dataSource": {
+              "type": "tableV3",
+              "dataStoreId": "26a46736-33eb-4533-9cda-d6df80a0577a",
+              "id": "5cadb2d9-2d3c-498b-b464-8f9eff8c5dd5",
+              "name": "Totals",
+              "query": [],
+              "limit": 1,
+              "offset": 0,
+              "isView": true,
+              "subscribeToChanges": true
+            },
+            "emptyText": "",
+            "display": "block",
+            "columns": {
+              "xs": 12
+            },
+            "justify": "flex-start",
+            "spacing": 0,
+            "sortContent": false,
+            "hideSort": true,
+            "filterContent": false,
+            "unfilteredLabel": "All",
+            "hideFilter": true,
+            "initialFilter": "",
+            "allowedSortAndFilterOptions": [],
+            "pagination": false,
+            "pagColor": "primary",
+            "pagVariant": "text",
+            "pagSize": "medium",
+            "pagShape": "round",
+            "pagSiblingCount": 1,
+            "pagShowFirstLastButtons": false,
+            "pagBoundaryCount": 1,
+            "pagHideNextPrev": false,
+            "pagItemsPerPage": 10,
+            "pagPosition": "center",
+            "pagShowItemsPerPageSelector": false,
+            "pagItemsPerPageSelectorOptions": "",
+            "showPageLabel": false,
+            "sortSearchFilterBarPosition": "flex-end",
+            "searchContent": false,
+            "sortFilterButtonColor": "primary",
+            "remoteData": false,
+            "eventListenerFilterName": "5c4d4617-7ee0-576c-9aad-61ebebcb84af_filter",
+            "eventListenerSortName": "5c4d4617-7ee0-576c-9aad-61ebebcb84af_sort",
+            "eventListenerSearchName": "5c4d4617-7ee0-576c-9aad-61ebebcb84af_search",
+            "virtualisation": false,
+            "allowDynamicHeight": false,
+            "direction": "row",
+            "alignment": "flex-start"
+          },
+          "slots": {
+            "template": [
+              "8aecef47-dc29-58ce-9497-46fc5e34ba15"
+            ],
+            "root": []
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "a2d02dfd-47ee-5c49-84e7-ce56bbccc6e4": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "a2d02dfd-47ee-5c49-84e7-ce56bbccc6e4",
+          "name": "Live dot",
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": []
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-dot"
+            ]
+          },
+          "style": {
+            "flex": "0 0 9px"
+          }
+        },
+        "4edd7768-1cd5-591c-801b-8e7166f5bacb": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "4edd7768-1cd5-591c-801b-8e7166f5bacb",
+          "name": "Live text",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022Live. Updates from everyone appear here straight away.\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 54, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_14px\u0022}], \u0022entityRanges\u0022: [], \u0022data\u0022: {}}], \u0022entityMap\u0022: {}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "4edd7768-1cd5-591c-801b-8e7166f5bacb_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-muted"
+            ]
+          }
+        },
+        "7067d64b-7c3a-5b68-b6d8-31e829c82944": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "7067d64b-7c3a-5b68-b6d8-31e829c82944",
+          "name": "Live status",
+          "options": {
+            "spaceBetween": 2.0,
+            "align": "center",
+            "justify": "start",
+            "direction": 0,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "a2d02dfd-47ee-5c49-84e7-ce56bbccc6e4",
+              "4edd7768-1cd5-591c-801b-8e7166f5bacb"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "313905c2-9401-5ed9-805a-b8b3299c4a6a": {
+          "definitionId": "3ffb8552-bd8f-4059-9c96-1f1c1b0af125",
+          "events": {
+            "nodes": [
+              {
+                "category": "event",
+                "nodeId": "800bb9b6-f0eb-5437-be78-d751ec7e2c85",
+                "key": "onChange",
+                "label": "Change",
+                "name": "Change",
+                "position": [
+                  2,
+                  4
+                ],
+                "outputs": [
+                  {
+                    "key": "value",
+                    "label": "value",
+                    "type": "String"
+                  },
+                  {
+                    "key": "characterCount",
+                    "label": "Character Count",
+                    "type": "Number"
+                  },
+                  {
+                    "key": "overLimit",
+                    "label": "Over Character Limit",
+                    "type": "Boolean"
+                  },
+                  {
+                    "key": "validationPassed",
+                    "label": "Validation Passed",
+                    "type": "Boolean"
+                  }
+                ],
+                "map": {}
+              },
+              {
+                "chunkId": "65e1983aa660d35a24cc0a17",
+                "type": "web",
+                "category": "action",
+                "definitionId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
+                "nodeId": "4408c57f-1f98-596d-afeb-33f8e6bad34d",
+                "key": "set_in_page_value",
+                "label": "Set In Page Value",
+                "name": "Set In Page Value",
+                "inputs": [
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "Persistent",
+                        "value": "Persistent"
+                      },
+                      {
+                        "label": "Session",
+                        "value": "Session"
+                      },
+                      {
+                        "label": "Temporary",
+                        "value": "Temporary"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "storage",
+                    "label": "Storage",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "key",
+                    "label": "Key",
+                    "type": "IPV"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  },
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "String",
+                        "value": "String"
+                      },
+                      {
+                        "label": "Number",
+                        "value": "Number"
+                      },
+                      {
+                        "label": "Boolean",
+                        "value": "Boolean"
+                      },
+                      {
+                        "label": "List",
+                        "value": "Array"
+                      },
+                      {
+                        "label": "Any",
+                        "value": "Any"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "type",
+                    "label": "Type",
+                    "type": "String"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "storage": "Session",
+                  "key": "pt_name",
+                  "value": "$$value\u002B800bb9b6-f0eb-5437-be78-d751ec7e2c85:value - Change$$",
+                  "type": "String"
+                },
+                "position": [
+                  8,
+                  4
+                ]
+              },
+              {
+                "chunkId": "65e1983aa660d35a24cc0a17",
+                "type": "web",
+                "category": "action",
+                "definitionId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
+                "nodeId": "93df7613-426b-50cf-9380-9d615cd35e60",
+                "key": "set_in_page_value",
+                "label": "Set In Page Value",
+                "name": "Set In Page Value",
+                "inputs": [
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "Persistent",
+                        "value": "Persistent"
+                      },
+                      {
+                        "label": "Session",
+                        "value": "Session"
+                      },
+                      {
+                        "label": "Temporary",
+                        "value": "Temporary"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "storage",
+                    "label": "Storage",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "key",
+                    "label": "Key",
+                    "type": "IPV"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  },
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "String",
+                        "value": "String"
+                      },
+                      {
+                        "label": "Number",
+                        "value": "Number"
+                      },
+                      {
+                        "label": "Boolean",
+                        "value": "Boolean"
+                      },
+                      {
+                        "label": "List",
+                        "value": "Array"
+                      },
+                      {
+                        "label": "Any",
+                        "value": "Any"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "type",
+                    "label": "Type",
+                    "type": "String"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "storage": "Session",
+                  "key": "pt_note",
+                  "value": "",
+                  "type": "String"
+                },
+                "position": [
+                  14,
+                  4
+                ]
+              }
+            ],
+            "links": [
+              {
+                "id": "6fd84edd-1d9e-5771-9910-f21236ed27d3",
+                "from": "800bb9b6-f0eb-5437-be78-d751ec7e2c85",
+                "to": "4408c57f-1f98-596d-afeb-33f8e6bad34d"
+              },
+              {
+                "id": "30027e75-c69d-5254-b255-3c3436ed22fb",
+                "from": "4408c57f-1f98-596d-afeb-33f8e6bad34d",
+                "to": "93df7613-426b-50cf-9380-9d615cd35e60"
+              }
+            ]
+          },
+          "id": "313905c2-9401-5ed9-805a-b8b3299c4a6a",
+          "name": "Name field",
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": "Add a drinker"
+              }
+            ],
+            "variable": "name",
+            "fieldType": "text",
+            "required": false,
+            "rows": 1,
+            "defaultValue": "",
+            "disabled": false,
+            "eventListenerName": "313905c2-9401-5ed9-805a-b8b3299c4a6a_setValue",
+            "validationRegex": "",
+            "errorMessage": "",
+            "debouncedOnChange": false,
+            "debounceDelay": 250,
+            "variant": "outlined",
+            "size": "medium",
+            "margin": "none",
+            "color": "primary",
+            "showBorder": true,
+            "height": "",
+            "showCharacterCount": false,
+            "hasCharacterLimit": false,
+            "characterLimit": 10000
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-field"
+            ]
+          },
+          "style": {
+            "width": "100%"
+          }
+        },
+        "245a3619-2e95-58e6-88ac-6066eebc3eef": {
+          "definitionId": "04d449e8-2206-4659-8337-40c3192f2be9",
+          "events": {
+            "nodes": [
+              {
+                "category": "event",
+                "nodeId": "8653ca8f-9a68-517f-8063-56b0671e5956",
+                "key": "onClick",
+                "label": "Click",
+                "name": "Click",
+                "position": [
+                  2,
+                  4
+                ],
+                "outputs": [],
+                "map": {}
+              },
+              {
+                "chunkId": "65defdd1ea03e9213deb23c0",
+                "type": "web",
+                "category": "action",
+                "definitionId": "54751c64-6f6b-4c58-aaaa-d8d677d7feba",
+                "nodeId": "e68d9dff-b57f-59db-887d-a6735ee08a73",
+                "key": "delay",
+                "label": "Delay",
+                "name": "Delay",
+                "inputs": [
+                  {
+                    "required": false,
+                    "helperText": "Delay in milliseconds",
+                    "skipEvaluation": false,
+                    "key": "delay",
+                    "label": "Delay",
+                    "type": "Number"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "delay": 200
+                },
+                "position": [
+                  8,
+                  4
+                ]
+              },
+              {
+                "chunkId": "691605aa83242d9480bdba21",
+                "type": "web",
+                "category": "action",
+                "definitionId": "dd33a36d-14b8-42eb-82e0-190907f5a627",
+                "nodeId": "e5488845-efb6-53f7-822d-90ee28b9f6b0",
+                "key": "get_table_data_with_query",
+                "label": "Get Table Data With Query",
+                "name": "Get Table Data With Query",
+                "inputs": [
+                  {
+                    "required": true,
+                    "skipEvaluation": true,
+                    "meta": {
+                      "allowViews": true
+                    },
+                    "key": "table",
+                    "label": "Table",
+                    "type": "Table"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "query",
+                    "label": "Query",
+                    "type": "Query"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "limit",
+                    "label": "Limit",
+                    "type": "Number"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "offset",
+                    "label": "Offset",
+                    "type": "Number"
+                  }
+                ],
+                "outputs": [
+                  {
+                    "key": "table",
+                    "label": "Table",
+                    "type": "Table"
+                  }
+                ],
+                "map": {
+                  "table": "$$People@eyJ0eXBlIjoidGFibGVWMyIsImRhdGFTdG9yZUlkIjoiMjZhNDY3MzYtMzNlYi00NTMzLTljZGEtZDZkZjgwYTA1NzdhIiwiaWQiOiIwMWEyNjFjYy1mYWUzLTc2NDItYThhNS04YTdkYWZhZjM3M2QiLCJuYW1lIjoiUGVvcGxlIiwicXVlcnkiOltdLCJpc1ZpZXciOmZhbHNlfQ==:People$$",
+                  "query": [],
+                  "limit": 1000,
+                  "offset": 0
+                },
+                "position": [
+                  14,
+                  4
+                ]
+              },
+              {
+                "chunkId": "6a8c1c2f034b7316f880b743",
+                "type": "web",
+                "category": "action",
+                "definitionId": "6710a202-fff2-46ee-9359-4b5e65929f9f",
+                "nodeId": "2bd92abb-1fbb-5c66-9a61-4711733517f9",
+                "key": "execute_javascript",
+                "label": "Execute JavaScript",
+                "name": "Execute JavaScript",
+                "inputs": [
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "inputs",
+                    "label": "Inputs",
+                    "type": "KeyValue"
+                  },
+                  {
+                    "required": false,
+                    "helperText": "Return a JS Function or a value",
+                    "skipEvaluation": false,
+                    "key": "code",
+                    "label": "Code",
+                    "type": "Javascript"
+                  }
+                ],
+                "outputs": [
+                  {
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  }
+                ],
+                "map": {
+                  "inputs": [
+                    {
+                      "id": "7e622a87-a1fc-5f8c-96d9-66cc3d439d2e",
+                      "key": "rows",
+                      "value": "$$table\u002Be5488845-efb6-53f7-822d-90ee28b9f6b0:Table - Get Table Data With Query$$",
+                      "skipEvaluation": false
+                    },
+                    {
+                      "id": "2ef43820-42a4-5d4f-ae95-c4f2bcac030a",
+                      "key": "name",
+                      "value": "$$pt_name@eyJ0eXBlIjoiaW5QYWdlVmFsdWUiLCJrZXkiOiJwdF9uYW1lIiwic3RvcmFnZSI6IlNlc3Npb24ifQ==:pt_name$$",
+                      "skipEvaluation": false
+                    }
+                  ],
+                  "code": "const rowsOf = (k) =\u003E { let t = Context.get(k);\n  if (typeof t === \u0027string\u0027) { try { t = JSON.parse(t); } catch (e) { t = []; } }\n  const a = Array.isArray(t) ? t : ((t \u0026\u0026 (t.values || t.data || t.rows)) || []);\n  return a.map(r =\u003E (r \u0026\u0026 r.recordValue) ? r.recordValue : r); };\nconst s = (v) =\u003E (v === null || v === undefined) ? \u0027\u0027 : String(v);\nconst idOf = (v) =\u003E (v \u0026\u0026 typeof v === \u0027object\u0027) ? s(v.id || (v.recordValue \u0026\u0026 v.recordValue.id)) : s(v);\nconst clean = (v) =\u003E s(v).replace(/\\s\u002B/g, \u0027 \u0027).trim().slice(0, 30);\nconst taken = (n) =\u003E rowsOf(\u0027rows\u0027).some(r =\u003E s(r.name).toLowerCase() === n.toLowerCase());\nconst n = clean(Context.get(\u0027name\u0027));\nif (!n) return \u0027Type a name first.\u0027;\nif (taken(n)) return n \u002B \u0027 is already on the board.\u0027;\nreturn \u0027\u0027;"
+                },
+                "position": [
+                  20,
+                  4
+                ]
+              },
+              {
+                "chunkId": "65e1983aa660d35a24cc0a17",
+                "type": "web",
+                "category": "action",
+                "definitionId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
+                "nodeId": "069f9206-82dc-5f13-a554-5598d275d17b",
+                "key": "set_in_page_value",
+                "label": "Set In Page Value",
+                "name": "Set In Page Value",
+                "inputs": [
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "Persistent",
+                        "value": "Persistent"
+                      },
+                      {
+                        "label": "Session",
+                        "value": "Session"
+                      },
+                      {
+                        "label": "Temporary",
+                        "value": "Temporary"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "storage",
+                    "label": "Storage",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "key",
+                    "label": "Key",
+                    "type": "IPV"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  },
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "String",
+                        "value": "String"
+                      },
+                      {
+                        "label": "Number",
+                        "value": "Number"
+                      },
+                      {
+                        "label": "Boolean",
+                        "value": "Boolean"
+                      },
+                      {
+                        "label": "List",
+                        "value": "Array"
+                      },
+                      {
+                        "label": "Any",
+                        "value": "Any"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "type",
+                    "label": "Type",
+                    "type": "String"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "storage": "Session",
+                  "key": "pt_note",
+                  "value": "$$value\u002B2bd92abb-1fbb-5c66-9a61-4711733517f9:Value - Execute JavaScript$$",
+                  "type": "String"
+                },
+                "position": [
+                  26,
+                  4
+                ]
+              },
+              {
+                "chunkId": "6a8c1c2f034b7316f880b743",
+                "type": "web",
+                "category": "action",
+                "definitionId": "6710a202-fff2-46ee-9359-4b5e65929f9f",
+                "nodeId": "d024b37d-c74c-5433-9824-6a75ec754bee",
+                "key": "execute_javascript",
+                "label": "Execute JavaScript",
+                "name": "Execute JavaScript",
+                "inputs": [
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "inputs",
+                    "label": "Inputs",
+                    "type": "KeyValue"
+                  },
+                  {
+                    "required": false,
+                    "helperText": "Return a JS Function or a value",
+                    "skipEvaluation": false,
+                    "key": "code",
+                    "label": "Code",
+                    "type": "Javascript"
+                  }
+                ],
+                "outputs": [
+                  {
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  }
+                ],
+                "map": {
+                  "inputs": [
+                    {
+                      "id": "7e622a87-a1fc-5f8c-96d9-66cc3d439d2e",
+                      "key": "rows",
+                      "value": "$$table\u002Be5488845-efb6-53f7-822d-90ee28b9f6b0:Table - Get Table Data With Query$$",
+                      "skipEvaluation": false
+                    },
+                    {
+                      "id": "2ef43820-42a4-5d4f-ae95-c4f2bcac030a",
+                      "key": "name",
+                      "value": "$$pt_name@eyJ0eXBlIjoiaW5QYWdlVmFsdWUiLCJrZXkiOiJwdF9uYW1lIiwic3RvcmFnZSI6IlNlc3Npb24ifQ==:pt_name$$",
+                      "skipEvaluation": false
+                    }
+                  ],
+                  "code": "const rowsOf = (k) =\u003E { let t = Context.get(k);\n  if (typeof t === \u0027string\u0027) { try { t = JSON.parse(t); } catch (e) { t = []; } }\n  const a = Array.isArray(t) ? t : ((t \u0026\u0026 (t.values || t.data || t.rows)) || []);\n  return a.map(r =\u003E (r \u0026\u0026 r.recordValue) ? r.recordValue : r); };\nconst s = (v) =\u003E (v === null || v === undefined) ? \u0027\u0027 : String(v);\nconst idOf = (v) =\u003E (v \u0026\u0026 typeof v === \u0027object\u0027) ? s(v.id || (v.recordValue \u0026\u0026 v.recordValue.id)) : s(v);\nconst clean = (v) =\u003E s(v).replace(/\\s\u002B/g, \u0027 \u0027).trim().slice(0, 30);\nconst taken = (n) =\u003E rowsOf(\u0027rows\u0027).some(r =\u003E s(r.name).toLowerCase() === n.toLowerCase());\nconst n = clean(Context.get(\u0027name\u0027));\nreturn (n \u0026\u0026 !taken(n)) ? \u0027yes\u0027 : \u0027no\u0027;"
+                },
+                "position": [
+                  32,
+                  4
+                ]
+              },
+              {
+                "chunkId": "6a8c1c2f034b7316f880b743",
+                "type": "web",
+                "category": "action",
+                "definitionId": "6710a202-fff2-46ee-9359-4b5e65929f9f",
+                "nodeId": "ebf9c87f-9d82-57be-ae0d-87e2d5965515",
+                "key": "execute_javascript",
+                "label": "Execute JavaScript",
+                "name": "Execute JavaScript",
+                "inputs": [
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "inputs",
+                    "label": "Inputs",
+                    "type": "KeyValue"
+                  },
+                  {
+                    "required": false,
+                    "helperText": "Return a JS Function or a value",
+                    "skipEvaluation": false,
+                    "key": "code",
+                    "label": "Code",
+                    "type": "Javascript"
+                  }
+                ],
+                "outputs": [
+                  {
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  }
+                ],
+                "map": {
+                  "inputs": [
+                    {
+                      "id": "2ef43820-42a4-5d4f-ae95-c4f2bcac030a",
+                      "key": "name",
+                      "value": "$$pt_name@eyJ0eXBlIjoiaW5QYWdlVmFsdWUiLCJrZXkiOiJwdF9uYW1lIiwic3RvcmFnZSI6IlNlc3Npb24ifQ==:pt_name$$",
+                      "skipEvaluation": false
+                    }
+                  ],
+                  "code": "const rowsOf = (k) =\u003E { let t = Context.get(k);\n  if (typeof t === \u0027string\u0027) { try { t = JSON.parse(t); } catch (e) { t = []; } }\n  const a = Array.isArray(t) ? t : ((t \u0026\u0026 (t.values || t.data || t.rows)) || []);\n  return a.map(r =\u003E (r \u0026\u0026 r.recordValue) ? r.recordValue : r); };\nconst s = (v) =\u003E (v === null || v === undefined) ? \u0027\u0027 : String(v);\nconst idOf = (v) =\u003E (v \u0026\u0026 typeof v === \u0027object\u0027) ? s(v.id || (v.recordValue \u0026\u0026 v.recordValue.id)) : s(v);\nconst clean = (v) =\u003E s(v).replace(/\\s\u002B/g, \u0027 \u0027).trim().slice(0, 30);\nconst taken = (n) =\u003E rowsOf(\u0027rows\u0027).some(r =\u003E s(r.name).toLowerCase() === n.toLowerCase());\nreturn JSON.stringify({name: clean(Context.get(\u0027name\u0027))});"
+                },
+                "position": [
+                  38,
+                  4
+                ]
+              },
+              {
+                "category": "exclusive",
+                "nodeId": "2bec0207-8429-5e3c-9e0e-9bda2512419e",
+                "key": "exclusive",
+                "label": "Exclusive",
+                "name": "Check",
+                "position": [
+                  44,
+                  4
+                ],
+                "map": {}
+              },
+              {
+                "chunkId": "691601de83242d9480bdba20",
+                "type": "web",
+                "category": "action",
+                "definitionId": "82b74fcc-5158-4285-9306-772bad1fbe24",
+                "nodeId": "1a62841b-b520-52ca-92d2-87096144a744",
+                "key": "add_row_to_table",
+                "label": "Add Row to Table",
+                "name": "Add Row to Table",
+                "inputs": [
+                  {
+                    "required": true,
+                    "skipEvaluation": true,
+                    "key": "table",
+                    "label": "table",
+                    "type": "Table"
+                  },
+                  {
+                    "required": true,
+                    "skipEvaluation": false,
+                    "key": "record",
+                    "label": "record",
+                    "type": "JSON"
+                  }
+                ],
+                "outputs": [
+                  {
+                    "key": "rowId",
+                    "label": "Row Id",
+                    "type": "String"
+                  }
+                ],
+                "map": {
+                  "table": "$$People@eyJ0eXBlIjoidGFibGVWMyIsImRhdGFTdG9yZUlkIjoiMjZhNDY3MzYtMzNlYi00NTMzLTljZGEtZDZkZjgwYTA1NzdhIiwiaWQiOiIwMWEyNjFjYy1mYWUzLTc2NDItYThhNS04YTdkYWZhZjM3M2QiLCJuYW1lIjoiUGVvcGxlIiwicXVlcnkiOltdLCJpc1ZpZXciOmZhbHNlfQ==:People$$",
+                  "record": "$$value\u002Bebf9c87f-9d82-57be-ae0d-87e2d5965515:Value - Execute JavaScript$$"
+                },
+                "position": [
+                  50,
+                  4
+                ]
+              },
+              {
+                "chunkId": "65e1c66da660d35a24cc0a4a",
+                "type": "web",
+                "category": "action",
+                "definitionId": "cbaeab10-733a-4889-a397-5c92e3849162",
+                "nodeId": "fb7bebe5-cddf-5a9f-8e2c-b57aba1b55c1",
+                "key": "trigger_event_listener",
+                "label": "Trigger Event Listener",
+                "name": "Trigger Event Listener",
+                "inputs": [
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "listenerName",
+                    "label": "Listener Name",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "data",
+                    "label": "Data",
+                    "type": "Any"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "listenerName": "313905c2-9401-5ed9-805a-b8b3299c4a6a_setValue",
+                  "data": ""
+                },
+                "position": [
+                  56,
+                  4
+                ]
+              },
+              {
+                "chunkId": "65e1983aa660d35a24cc0a17",
+                "type": "web",
+                "category": "action",
+                "definitionId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
+                "nodeId": "ecba8862-329b-5b75-82fe-68ebf9a37de4",
+                "key": "set_in_page_value",
+                "label": "Set In Page Value",
+                "name": "Set In Page Value",
+                "inputs": [
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "Persistent",
+                        "value": "Persistent"
+                      },
+                      {
+                        "label": "Session",
+                        "value": "Session"
+                      },
+                      {
+                        "label": "Temporary",
+                        "value": "Temporary"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "storage",
+                    "label": "Storage",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "key",
+                    "label": "Key",
+                    "type": "IPV"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  },
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "String",
+                        "value": "String"
+                      },
+                      {
+                        "label": "Number",
+                        "value": "Number"
+                      },
+                      {
+                        "label": "Boolean",
+                        "value": "Boolean"
+                      },
+                      {
+                        "label": "List",
+                        "value": "Array"
+                      },
+                      {
+                        "label": "Any",
+                        "value": "Any"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "type",
+                    "label": "Type",
+                    "type": "String"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "storage": "Session",
+                  "key": "pt_name",
+                  "value": "",
+                  "type": "String"
+                },
+                "position": [
+                  62,
+                  4
+                ]
+              }
+            ],
+            "links": [
+              {
+                "id": "de7513ca-713b-50d5-bdf0-a95a07960f22",
+                "from": "8653ca8f-9a68-517f-8063-56b0671e5956",
+                "to": "e68d9dff-b57f-59db-887d-a6735ee08a73"
+              },
+              {
+                "id": "06dad2a3-1b97-5782-a3b9-026b77f362e8",
+                "from": "e68d9dff-b57f-59db-887d-a6735ee08a73",
+                "to": "e5488845-efb6-53f7-822d-90ee28b9f6b0"
+              },
+              {
+                "id": "280b7edb-adb5-56f7-b309-2709495ef979",
+                "from": "e5488845-efb6-53f7-822d-90ee28b9f6b0",
+                "to": "2bd92abb-1fbb-5c66-9a61-4711733517f9"
+              },
+              {
+                "id": "ed5f3eb0-a3b8-50ab-b658-903127601eb7",
+                "from": "2bd92abb-1fbb-5c66-9a61-4711733517f9",
+                "to": "069f9206-82dc-5f13-a554-5598d275d17b"
+              },
+              {
+                "id": "448aef4c-aa13-5390-8d40-2f6ab9fa7af6",
+                "from": "069f9206-82dc-5f13-a554-5598d275d17b",
+                "to": "d024b37d-c74c-5433-9824-6a75ec754bee"
+              },
+              {
+                "id": "81b083c6-904e-58db-b152-3630a0cbfe9e",
+                "from": "d024b37d-c74c-5433-9824-6a75ec754bee",
+                "to": "ebf9c87f-9d82-57be-ae0d-87e2d5965515"
+              },
+              {
+                "id": "016afdc1-5f0a-5a1e-84d0-78b1b131e0d3",
+                "from": "ebf9c87f-9d82-57be-ae0d-87e2d5965515",
+                "to": "2bec0207-8429-5e3c-9e0e-9bda2512419e"
+              },
+              {
+                "id": "5b890701-3e6c-50bc-9e85-d9ccf7ac3d08",
+                "from": "2bec0207-8429-5e3c-9e0e-9bda2512419e",
+                "to": "1a62841b-b520-52ca-92d2-87096144a744",
+                "condition": "\u0027$$value\u002Bd024b37d-c74c-5433-9824-6a75ec754bee:Value - Execute JavaScript$$\u0027 === \u0027yes\u0027"
+              },
+              {
+                "id": "b60c06e4-c6dc-5f5d-97d8-4d28b9b398db",
+                "from": "1a62841b-b520-52ca-92d2-87096144a744",
+                "to": "fb7bebe5-cddf-5a9f-8e2c-b57aba1b55c1"
+              },
+              {
+                "id": "88b0d179-31e5-55fb-84bc-4802c69492c6",
+                "from": "fb7bebe5-cddf-5a9f-8e2c-b57aba1b55c1",
+                "to": "ecba8862-329b-5b75-82fe-68ebf9a37de4"
+              }
+            ]
+          },
+          "id": "245a3619-2e95-58e6-88ac-6066eebc3eef",
+          "name": "Add button",
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": "Add"
+              }
+            ],
+            "color": "primary",
+            "variant": "contained",
+            "openModal": false,
+            "fullWidth": false,
+            "size": "medium",
+            "disableElevation": true,
+            "square": false,
+            "eventListenerName": "245a3619-2e95-58e6-88ac-6066eebc3eef_toggleDisabled",
+            "disabled": false,
+            "invertDisabledVal": false
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-add"
+            ]
+          },
+          "style": {
+            "flex": "0 0 auto"
+          }
+        },
+        "6b930516-65ac-5950-aa82-022757749f5e": {
+          "definitionId": "cfe16000-b20d-488e-b9a6-17e3123cbf36",
+          "id": "6b930516-65ac-5950-aa82-022757749f5e",
+          "name": "Name form",
+          "options": {
+            "formType": "ipv",
+            "ipvPrefix": "pt_",
+            "ipvKeys": [
+              "name"
+            ],
+            "storageType": "Session",
+            "ipvOnChange": true,
+            "openOnSubmit": false,
+            "openModal": false,
+            "waitForWorkflow": false,
+            "blankFormValuesAfterSubmission": false,
+            "userInfoInputKey": "",
+            "successMessage": "",
+            "errorMessage": "",
+            "formContextListenerName": "6b930516-65ac-5950-aa82-022757749f5e_formContext"
+          },
+          "slots": {
+            "form": [
+              "313905c2-9401-5ed9-805a-b8b3299c4a6a"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {
+            "width": "100%"
+          }
+        },
+        "a06559ee-a5cc-5b60-8cc6-367549e20609": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "a06559ee-a5cc-5b60-8cc6-367549e20609",
+          "name": "Name field wrap",
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "6b930516-65ac-5950-aa82-022757749f5e"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          },
+          "style": {
+            "flex": "1 1 auto",
+            "minWidth": "0"
+          }
+        },
+        "0ed7ecab-ed82-59f3-b065-2b2a74e1968f": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "0ed7ecab-ed82-59f3-b065-2b2a74e1968f",
+          "name": "Add drinker",
+          "options": {
+            "spaceBetween": 2.0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 0,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "a06559ee-a5cc-5b60-8cc6-367549e20609",
+              "245a3619-2e95-58e6-88ac-6066eebc3eef"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-addrow"
+            ]
+          }
+        },
+        "9ec001b7-d1e6-51b8-b1d7-c590e49473c6": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "9ec001b7-d1e6-51b8-b1d7-c590e49473c6",
+          "name": "Add note",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022pt_note\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 7, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_14px\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 7, \u0022key\u0022: 0}], \u0022data\u0022: {}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022inPageValue\u0022, \u0022key\u0022: \u0022pt_note\u0022, \u0022storage\u0022: \u0022Session\u0022}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "9ec001b7-d1e6-51b8-b1d7-c590e49473c6_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-note"
+            ]
+          }
+        },
+        "bc3734fc-72e0-53b9-aa79-2f882db1d480": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "bc3734fc-72e0-53b9-aa79-2f882db1d480",
+          "name": "Leader star",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022\\u2605\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 1, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_22px\u0022}], \u0022entityRanges\u0022: [], \u0022data\u0022: {}}], \u0022entityMap\u0022: {}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "bc3734fc-72e0-53b9-aa79-2f882db1d480_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-star"
+            ]
+          }
+        },
+        "fd6314dd-6b7d-51e4-ac99-768ef9080949": {
+          "definitionId": "360bbd49-b840-46f6-a2b9-347a953cb6cf",
+          "id": "fd6314dd-6b7d-51e4-ac99-768ef9080949",
+          "name": "Leading?",
+          "options": {
+            "condition": [
+              {
+                "kind": "text",
+                "text": "Number(\u0027"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "context",
+                  "sourceId": "b8a730d4-8d87-4810-af19-33cd103db059",
+                  "sourceType": "tableV3",
+                  "key": "lead",
+                  "kind": "String",
+                  "tableName": "Leaderboard",
+                  "subchip": ""
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0027 || 0) === 1"
+              }
+            ],
+            "displayOnError": false
+          },
+          "slots": {
+            "root": [
+              "bc3734fc-72e0-53b9-aa79-2f882db1d480"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "96db9674-8a72-580a-be01-29145ff35eab": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "96db9674-8a72-580a-be01-29145ff35eab",
+          "name": "Rank",
+          "options": {
+            "spaceBetween": 0,
+            "align": "center",
+            "justify": "center",
+            "direction": 1,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "fd6314dd-6b7d-51e4-ac99-768ef9080949"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-rank"
+            ]
+          }
+        },
+        "b0fb7daf-ec25-5cbb-bc80-8db71271b979": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "b0fb7daf-ec25-5cbb-bc80-8db71271b979",
+          "name": "Name",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022name\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 4, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_18px\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 4, \u0022key\u0022: 0}], \u0022data\u0022: {}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u0022b8a730d4-8d87-4810-af19-33cd103db059\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022name\u0022, \u0022kind\u0022: \u0022String\u0022, \u0022tableName\u0022: \u0022Leaderboard\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "b0fb7daf-ec25-5cbb-bc80-8db71271b979_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-name"
+            ]
+          }
+        },
+        "dc2a8a6f-32d0-50cb-9b67-859cb7c4e664": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "dc2a8a6f-32d0-50cb-9b67-859cb7c4e664",
+          "name": "Pint count",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022pints\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 5, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_24px\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 5, \u0022key\u0022: 0}], \u0022data\u0022: {}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u0022b8a730d4-8d87-4810-af19-33cd103db059\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022pints\u0022, \u0022kind\u0022: \u0022String\u0022, \u0022tableName\u0022: \u0022Leaderboard\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "dc2a8a6f-32d0-50cb-9b67-859cb7c4e664_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-count-num"
+            ]
+          }
+        },
+        "721bfed2-a524-567b-82fc-05ebb32b05c0": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "721bfed2-a524-567b-82fc-05ebb32b05c0",
+          "name": "Pint word",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022pintsWord\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 9, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_14px\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 9, \u0022key\u0022: 0}], \u0022data\u0022: {}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u0022b8a730d4-8d87-4810-af19-33cd103db059\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022pintsWord\u0022, \u0022kind\u0022: \u0022String\u0022, \u0022tableName\u0022: \u0022Leaderboard\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "721bfed2-a524-567b-82fc-05ebb32b05c0_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-muted"
+            ]
+          }
+        },
+        "5c9490c7-b5db-5a43-b85c-ddaf9bba7de1": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "5c9490c7-b5db-5a43-b85c-ddaf9bba7de1",
+          "name": "Count",
+          "options": {
+            "spaceBetween": 1.0,
+            "align": "baseline",
+            "justify": "start",
+            "direction": 0,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "dc2a8a6f-32d0-50cb-9b67-859cb7c4e664",
+              "721bfed2-a524-567b-82fc-05ebb32b05c0"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "5a201d98-fb26-5201-a965-f06efdcebe20": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "5a201d98-fb26-5201-a965-f06efdcebe20",
+          "name": "Who",
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "b0fb7daf-ec25-5cbb-bc80-8db71271b979",
+              "5c9490c7-b5db-5a43-b85c-ddaf9bba7de1"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-who"
+            ]
+          },
+          "style": {
+            "minWidth": "0"
+          }
+        },
+        "57523932-1dd2-5ae2-90cc-c6be98ba4081": {
+          "definitionId": "04d449e8-2206-4659-8337-40c3192f2be9",
+          "events": {
+            "nodes": [
+              {
+                "category": "event",
+                "nodeId": "d8794520-b439-5fd5-b8bf-2ed79b47ddb7",
+                "key": "onClick",
+                "label": "Click",
+                "name": "Click",
+                "position": [
+                  2,
+                  4
+                ],
+                "outputs": [],
+                "map": {}
+              },
+              {
+                "category": "exclusive",
+                "nodeId": "b2e93ca1-dd8f-5c7a-8e24-ff7adc5504b1",
+                "key": "exclusive",
+                "label": "Exclusive",
+                "name": "Check",
+                "position": [
+                  8,
+                  4
+                ],
+                "map": {}
+              },
+              {
+                "chunkId": "691601de83242d9480bdba20",
+                "type": "web",
+                "category": "action",
+                "definitionId": "82b74fcc-5158-4285-9306-772bad1fbe24",
+                "nodeId": "3a18758b-53f4-5aa9-82cd-e2d665a37030",
+                "key": "add_row_to_table",
+                "label": "Add Row to Table",
+                "name": "Add Row to Table",
+                "inputs": [
+                  {
+                    "required": true,
+                    "skipEvaluation": true,
+                    "key": "table",
+                    "label": "table",
+                    "type": "Table"
+                  },
+                  {
+                    "required": true,
+                    "skipEvaluation": false,
+                    "key": "record",
+                    "label": "record",
+                    "type": "JSON"
+                  }
+                ],
+                "outputs": [
+                  {
+                    "key": "rowId",
+                    "label": "Row Id",
+                    "type": "String"
+                  }
+                ],
+                "map": {
+                  "table": "$$Pints@eyJ0eXBlIjoidGFibGVWMyIsImRhdGFTdG9yZUlkIjoiMjZhNDY3MzYtMzNlYi00NTMzLTljZGEtZDZkZjgwYTA1NzdhIiwiaWQiOiIwMWEyNjFjZC0wZDZkLTcxMWQtOGY5Mi0zMjBjNDI4MmVjYmQiLCJuYW1lIjoiUGludHMiLCJxdWVyeSI6W10sImlzVmlldyI6ZmFsc2V9:Pints$$",
+                  "record": "{\u0022personId\u0022:\u0022$$personId@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiYjhhNzMwZDQtOGQ4Ny00ODEwLWFmMTktMzNjZDEwM2RiMDU5Iiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJwZXJzb25JZCIsImtpbmQiOiJTdHJpbmciLCJ0YWJsZU5hbWUiOiJMZWFkZXJib2FyZCIsInN1YmNoaXAiOiIifQ==:personId$$\u0022}"
+                },
+                "position": [
+                  14,
+                  4
+                ]
+              }
+            ],
+            "links": [
+              {
+                "id": "f4786f1d-bbfa-5451-892e-650668ed43d5",
+                "from": "d8794520-b439-5fd5-b8bf-2ed79b47ddb7",
+                "to": "b2e93ca1-dd8f-5c7a-8e24-ff7adc5504b1"
+              },
+              {
+                "id": "b356edac-c814-5a79-9c54-ad73b8596967",
+                "from": "b2e93ca1-dd8f-5c7a-8e24-ff7adc5504b1",
+                "to": "3a18758b-53f4-5aa9-82cd-e2d665a37030",
+                "condition": "\u0027$$personId@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiYjhhNzMwZDQtOGQ4Ny00ODEwLWFmMTktMzNjZDEwM2RiMDU5Iiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJwZXJzb25JZCIsImtpbmQiOiJTdHJpbmciLCJ0YWJsZU5hbWUiOiJMZWFkZXJib2FyZCIsInN1YmNoaXAiOiIifQ==:personId$$\u0027 !== \u0027\u0027"
+              }
+            ]
+          },
+          "id": "57523932-1dd2-5ae2-90cc-c6be98ba4081",
+          "name": "Add pint button",
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": "\u002B1 pint"
+              }
+            ],
+            "color": "error",
+            "variant": "contained",
+            "openModal": false,
+            "fullWidth": false,
+            "size": "medium",
+            "disableElevation": true,
+            "square": false,
+            "eventListenerName": "57523932-1dd2-5ae2-90cc-c6be98ba4081_toggleDisabled",
+            "disabled": false,
+            "invertDisabledVal": false
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-pour"
+            ]
+          }
+        },
+        "d7056010-ef1a-5020-a1c9-0f43630bfc52": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "d7056010-ef1a-5020-a1c9-0f43630bfc52",
+          "name": "Glasses",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022glasses\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 7, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_18px\u0022}], \u0022entityRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 7, \u0022key\u0022: 0}], \u0022data\u0022: {}}], \u0022entityMap\u0022: {\u00220\u0022: {\u0022type\u0022: \u0022DATACHIP\u0022, \u0022mutability\u0022: \u0022IMMUTABLE\u0022, \u0022data\u0022: {\u0022datachip\u0022: {\u0022type\u0022: \u0022context\u0022, \u0022sourceId\u0022: \u0022b8a730d4-8d87-4810-af19-33cd103db059\u0022, \u0022sourceType\u0022: \u0022tableV3\u0022, \u0022key\u0022: \u0022glasses\u0022, \u0022kind\u0022: \u0022String\u0022, \u0022tableName\u0022: \u0022Leaderboard\u0022, \u0022subchip\u0022: \u0022\u0022}}}}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "d7056010-ef1a-5020-a1c9-0f43630bfc52_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-glasses"
+            ]
+          }
+        },
+        "4ec6fa45-58c1-5831-8452-5180dc6a3f97": {
+          "definitionId": "04d449e8-2206-4659-8337-40c3192f2be9",
+          "events": {
+            "nodes": [
+              {
+                "category": "event",
+                "nodeId": "cd850b6c-03b9-563f-938d-f1673295f305",
+                "key": "onClick",
+                "label": "Click",
+                "name": "Click",
+                "position": [
+                  2,
+                  4
+                ],
+                "outputs": [],
+                "map": {}
+              },
+              {
+                "chunkId": "691605aa83242d9480bdba21",
+                "type": "web",
+                "category": "action",
+                "definitionId": "dd33a36d-14b8-42eb-82e0-190907f5a627",
+                "nodeId": "45bbf9e7-8b2e-5776-8ac4-7a8339fbfaba",
+                "key": "get_table_data_with_query",
+                "label": "Get Table Data With Query",
+                "name": "Get Table Data With Query",
+                "inputs": [
+                  {
+                    "required": true,
+                    "skipEvaluation": true,
+                    "meta": {
+                      "allowViews": true
+                    },
+                    "key": "table",
+                    "label": "Table",
+                    "type": "Table"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "query",
+                    "label": "Query",
+                    "type": "Query"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "limit",
+                    "label": "Limit",
+                    "type": "Number"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "offset",
+                    "label": "Offset",
+                    "type": "Number"
+                  }
+                ],
+                "outputs": [
+                  {
+                    "key": "table",
+                    "label": "Table",
+                    "type": "Table"
+                  }
+                ],
+                "map": {
+                  "table": "$$Pints@eyJ0eXBlIjoidGFibGVWMyIsImRhdGFTdG9yZUlkIjoiMjZhNDY3MzYtMzNlYi00NTMzLTljZGEtZDZkZjgwYTA1NzdhIiwiaWQiOiIwMWEyNjFjZC0wZDZkLTcxMWQtOGY5Mi0zMjBjNDI4MmVjYmQiLCJuYW1lIjoiUGludHMiLCJxdWVyeSI6W10sImlzVmlldyI6ZmFsc2UsIm9yZGVyQ29sdW1uIjoiY3JlYXRlZCIsIm9yZGVyQnkiOiJkZXNjIn0=:Pints$$",
+                  "query": [
+                    {
+                      "field": "personId",
+                      "operator": "=",
+                      "value": "$$personId@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiYjhhNzMwZDQtOGQ4Ny00ODEwLWFmMTktMzNjZDEwM2RiMDU5Iiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJwZXJzb25JZCIsImtpbmQiOiJTdHJpbmciLCJ0YWJsZU5hbWUiOiJMZWFkZXJib2FyZCIsInN1YmNoaXAiOiIifQ==:personId$$",
+                      "caseSensitive": false
+                    }
+                  ],
+                  "limit": 1000,
+                  "offset": 0
+                },
+                "position": [
+                  8,
+                  4
+                ]
+              },
+              {
+                "chunkId": "6a8c1c2f034b7316f880b743",
+                "type": "web",
+                "category": "action",
+                "definitionId": "6710a202-fff2-46ee-9359-4b5e65929f9f",
+                "nodeId": "dbfc81e3-e58d-55d9-9c53-21277da7b335",
+                "key": "execute_javascript",
+                "label": "Execute JavaScript",
+                "name": "Execute JavaScript",
+                "inputs": [
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "inputs",
+                    "label": "Inputs",
+                    "type": "KeyValue"
+                  },
+                  {
+                    "required": false,
+                    "helperText": "Return a JS Function or a value",
+                    "skipEvaluation": false,
+                    "key": "code",
+                    "label": "Code",
+                    "type": "Javascript"
+                  }
+                ],
+                "outputs": [
+                  {
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  }
+                ],
+                "map": {
+                  "inputs": [
+                    {
+                      "id": "a835d684-59ce-58c0-9c6a-9adb23a4f072",
+                      "key": "rows",
+                      "value": "$$table\u002B45bbf9e7-8b2e-5776-8ac4-7a8339fbfaba:Table - Get Table Data With Query$$",
+                      "skipEvaluation": false
+                    },
+                    {
+                      "id": "af1104f9-79fa-5449-b195-f508afc5e097",
+                      "key": "pid",
+                      "value": "$$personId@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiYjhhNzMwZDQtOGQ4Ny00ODEwLWFmMTktMzNjZDEwM2RiMDU5Iiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJwZXJzb25JZCIsImtpbmQiOiJTdHJpbmciLCJ0YWJsZU5hbWUiOiJMZWFkZXJib2FyZCIsInN1YmNoaXAiOiIifQ==:personId$$",
+                      "skipEvaluation": false
+                    }
+                  ],
+                  "code": "const rowsOf = (k) =\u003E { let t = Context.get(k);\n  if (typeof t === \u0027string\u0027) { try { t = JSON.parse(t); } catch (e) { t = []; } }\n  const a = Array.isArray(t) ? t : ((t \u0026\u0026 (t.values || t.data || t.rows)) || []);\n  return a.map(r =\u003E (r \u0026\u0026 r.recordValue) ? r.recordValue : r); };\nconst s = (v) =\u003E (v === null || v === undefined) ? \u0027\u0027 : String(v);\nconst idOf = (v) =\u003E (v \u0026\u0026 typeof v === \u0027object\u0027) ? s(v.id || (v.recordValue \u0026\u0026 v.recordValue.id)) : s(v);\nconst clean = (v) =\u003E s(v).replace(/\\s\u002B/g, \u0027 \u0027).trim().slice(0, 30);\nconst taken = (n) =\u003E rowsOf(\u0027rows\u0027).some(r =\u003E s(r.name).toLowerCase() === n.toLowerCase());\nconst pid = s(Context.get(\u0027pid\u0027));\nif (!pid) return \u0027\u0027;\nconst mine = rowsOf(\u0027rows\u0027).filter(r =\u003E s(r.personId) === pid);\nmine.sort((a, b) =\u003E s(b.created).localeCompare(s(a.created)));\nreturn mine.length ? s(mine[0].id) : \u0027\u0027;"
+                },
+                "position": [
+                  14,
+                  4
+                ]
+              },
+              {
+                "category": "exclusive",
+                "nodeId": "8de2459f-7d2d-5d8b-9632-ffedcaee74cd",
+                "key": "exclusive",
+                "label": "Exclusive",
+                "name": "Check",
+                "position": [
+                  20,
+                  4
+                ],
+                "map": {}
+              },
+              {
+                "chunkId": "6916010983242d9480bdba1e",
+                "type": "web",
+                "category": "action",
+                "definitionId": "f5371ec5-484b-4ab9-a4b8-5f4c5b505a9f",
+                "nodeId": "b46913af-c33b-59ef-9ffe-0cedd298020a",
+                "key": "delete_table_rows_by_query",
+                "label": "Delete Table Rows By Query",
+                "name": "Delete Table Rows By Query",
+                "inputs": [
+                  {
+                    "required": true,
+                    "skipEvaluation": true,
+                    "key": "table",
+                    "label": "Table",
+                    "type": "Table"
+                  },
+                  {
+                    "required": true,
+                    "skipEvaluation": false,
+                    "key": "query",
+                    "label": "Query",
+                    "type": "Query"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "table": "$$Pints@eyJ0eXBlIjoidGFibGVWMyIsImRhdGFTdG9yZUlkIjoiMjZhNDY3MzYtMzNlYi00NTMzLTljZGEtZDZkZjgwYTA1NzdhIiwiaWQiOiIwMWEyNjFjZC0wZDZkLTcxMWQtOGY5Mi0zMjBjNDI4MmVjYmQiLCJuYW1lIjoiUGludHMiLCJxdWVyeSI6W10sImlzVmlldyI6ZmFsc2V9:Pints$$",
+                  "query": [
+                    {
+                      "field": "id",
+                      "operator": "=",
+                      "value": "$$value\u002Bdbfc81e3-e58d-55d9-9c53-21277da7b335:Value - Execute JavaScript$$",
+                      "caseSensitive": false
+                    }
+                  ]
+                },
+                "position": [
+                  26,
+                  4
+                ]
+              },
+              {
+                "chunkId": "65e1c635a660d35a24cc0a49",
+                "type": "web",
+                "category": "action",
+                "definitionId": "bef0ca15-d96e-4fc0-9633-88b0e0b343b0",
+                "nodeId": "e7368fb5-edc0-5a4c-8b6b-0ab9fc894142",
+                "key": "refresh_datachip",
+                "label": "Refresh datachip",
+                "name": "Refresh datachip",
+                "inputs": [
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "property",
+                    "label": "Property",
+                    "type": "GetComponentProperty"
+                  },
+                  {
+                    "required": false,
+                    "helperText": "Ignore filters and other metadata when matching datachips. Useful when components update datachips dynamically (eg Dynamic Data Wrapper)",
+                    "skipEvaluation": false,
+                    "key": "fuzzy",
+                    "label": "Ignore filters",
+                    "type": "Boolean"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "property": {
+                    "componentName": "Leaderboard list",
+                    "path": "dataSource",
+                    "value": "94eb9dda-4769-50dc-a2a0-8ee302341f1a"
+                  },
+                  "fuzzy": true
+                },
+                "position": [
+                  32,
+                  4
+                ]
+              },
+              {
+                "chunkId": "65e1c635a660d35a24cc0a49",
+                "type": "web",
+                "category": "action",
+                "definitionId": "bef0ca15-d96e-4fc0-9633-88b0e0b343b0",
+                "nodeId": "0789cb53-fc6f-55ce-b4af-a2966b0590b8",
+                "key": "refresh_datachip",
+                "label": "Refresh datachip",
+                "name": "Refresh datachip",
+                "inputs": [
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "property",
+                    "label": "Property",
+                    "type": "GetComponentProperty"
+                  },
+                  {
+                    "required": false,
+                    "helperText": "Ignore filters and other metadata when matching datachips. Useful when components update datachips dynamically (eg Dynamic Data Wrapper)",
+                    "skipEvaluation": false,
+                    "key": "fuzzy",
+                    "label": "Ignore filters",
+                    "type": "Boolean"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "property": {
+                    "componentName": "Scoreboard data",
+                    "path": "dataSource",
+                    "value": "5c4d4617-7ee0-576c-9aad-61ebebcb84af"
+                  },
+                  "fuzzy": true
+                },
+                "position": [
+                  38,
+                  4
+                ]
+              },
+              {
+                "chunkId": "65e1c635a660d35a24cc0a49",
+                "type": "web",
+                "category": "action",
+                "definitionId": "bef0ca15-d96e-4fc0-9633-88b0e0b343b0",
+                "nodeId": "028bd0b4-6557-5d14-955e-5eb2ac3e102e",
+                "key": "refresh_datachip",
+                "label": "Refresh datachip",
+                "name": "Refresh datachip",
+                "inputs": [
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "property",
+                    "label": "Property",
+                    "type": "GetComponentProperty"
+                  },
+                  {
+                    "required": false,
+                    "helperText": "Ignore filters and other metadata when matching datachips. Useful when components update datachips dynamically (eg Dynamic Data Wrapper)",
+                    "skipEvaluation": false,
+                    "key": "fuzzy",
+                    "label": "Ignore filters",
+                    "type": "Boolean"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "property": {
+                    "componentName": "Empty state data",
+                    "path": "dataSource",
+                    "value": "d0a82ebc-4121-5d24-b38e-0b55b9da3ea6"
+                  },
+                  "fuzzy": true
+                },
+                "position": [
+                  44,
+                  4
+                ]
+              }
+            ],
+            "links": [
+              {
+                "id": "b30bc787-fa3c-55b1-b848-8eff5bc69557",
+                "from": "cd850b6c-03b9-563f-938d-f1673295f305",
+                "to": "45bbf9e7-8b2e-5776-8ac4-7a8339fbfaba"
+              },
+              {
+                "id": "e1cf063f-5452-527f-acc5-2fac3e91a100",
+                "from": "45bbf9e7-8b2e-5776-8ac4-7a8339fbfaba",
+                "to": "dbfc81e3-e58d-55d9-9c53-21277da7b335"
+              },
+              {
+                "id": "8923b626-bd26-5e5e-972d-e9d4236bdba4",
+                "from": "dbfc81e3-e58d-55d9-9c53-21277da7b335",
+                "to": "8de2459f-7d2d-5d8b-9632-ffedcaee74cd"
+              },
+              {
+                "id": "d02981dc-ed1c-53d2-b58a-8522d419e2f2",
+                "from": "8de2459f-7d2d-5d8b-9632-ffedcaee74cd",
+                "to": "b46913af-c33b-59ef-9ffe-0cedd298020a",
+                "condition": "\u0027$$value\u002Bdbfc81e3-e58d-55d9-9c53-21277da7b335:Value - Execute JavaScript$$\u0027 !== \u0027\u0027"
+              },
+              {
+                "id": "b6fe690f-955f-57a1-8db6-647f96649a4b",
+                "from": "b46913af-c33b-59ef-9ffe-0cedd298020a",
+                "to": "e7368fb5-edc0-5a4c-8b6b-0ab9fc894142"
+              },
+              {
+                "id": "434888cf-59e9-5c95-a032-4a096b34dc49",
+                "from": "e7368fb5-edc0-5a4c-8b6b-0ab9fc894142",
+                "to": "0789cb53-fc6f-55ce-b4af-a2966b0590b8"
+              },
+              {
+                "id": "11982248-aa76-5ff1-bd41-025386d6fb90",
+                "from": "0789cb53-fc6f-55ce-b4af-a2966b0590b8",
+                "to": "028bd0b4-6557-5d14-955e-5eb2ac3e102e"
+              }
+            ]
+          },
+          "id": "4ec6fa45-58c1-5831-8452-5180dc6a3f97",
+          "name": "Undo button",
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": "Undo last pint"
+              }
+            ],
+            "color": "inherit",
+            "variant": "text",
+            "openModal": false,
+            "fullWidth": false,
+            "size": "small",
+            "disableElevation": true,
+            "square": false,
+            "eventListenerName": "4ec6fa45-58c1-5831-8452-5180dc6a3f97_toggleDisabled",
+            "disabled": false,
+            "invertDisabledVal": false
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-link"
+            ]
+          }
+        },
+        "6535ad7d-5859-5521-88cf-89efedce248c": {
+          "definitionId": "360bbd49-b840-46f6-a2b9-347a953cb6cf",
+          "id": "6535ad7d-5859-5521-88cf-89efedce248c",
+          "name": "Has pints?",
+          "options": {
+            "condition": [
+              {
+                "kind": "text",
+                "text": "Number(\u0027"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "context",
+                  "sourceId": "b8a730d4-8d87-4810-af19-33cd103db059",
+                  "sourceType": "tableV3",
+                  "key": "pints",
+                  "kind": "String",
+                  "tableName": "Leaderboard",
+                  "subchip": ""
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0027 || 0) \u003E 0"
+              }
+            ],
+            "displayOnError": false
+          },
+          "slots": {
+            "root": [
+              "4ec6fa45-58c1-5831-8452-5180dc6a3f97"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "da008be2-ac8f-53c5-95c0-3b897f00b1f3": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "da008be2-ac8f-53c5-95c0-3b897f00b1f3",
+          "name": "Undo disabled",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022Undo last pint\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 14, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_14px\u0022}], \u0022entityRanges\u0022: [], \u0022data\u0022: {}}], \u0022entityMap\u0022: {}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "da008be2-ac8f-53c5-95c0-3b897f00b1f3_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-link-off"
+            ]
+          }
+        },
+        "a7a6795a-e072-593b-bf09-253254afaf78": {
+          "definitionId": "360bbd49-b840-46f6-a2b9-347a953cb6cf",
+          "id": "a7a6795a-e072-593b-bf09-253254afaf78",
+          "name": "No pints?",
+          "options": {
+            "condition": [
+              {
+                "kind": "text",
+                "text": "Number(\u0027"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "context",
+                  "sourceId": "b8a730d4-8d87-4810-af19-33cd103db059",
+                  "sourceType": "tableV3",
+                  "key": "pints",
+                  "kind": "String",
+                  "tableName": "Leaderboard",
+                  "subchip": ""
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0027 || 0) === 0"
+              }
+            ],
+            "displayOnError": false
+          },
+          "slots": {
+            "root": [
+              "da008be2-ac8f-53c5-95c0-3b897f00b1f3"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "fc7fa341-bc7b-5299-9edd-7f2f4cf0f76c": {
+          "definitionId": "04d449e8-2206-4659-8337-40c3192f2be9",
+          "events": {
+            "nodes": [
+              {
+                "category": "event",
+                "nodeId": "819cf0a3-2807-5e45-afeb-0cd7b5edbbef",
+                "key": "onClick",
+                "label": "Click",
+                "name": "Click",
+                "position": [
+                  2,
+                  4
+                ],
+                "outputs": [],
+                "map": {}
+              },
+              {
+                "category": "exclusive",
+                "nodeId": "060a6d5d-a3be-59cc-8088-1dbe03915271",
+                "key": "exclusive",
+                "label": "Exclusive",
+                "name": "Check",
+                "position": [
+                  8,
+                  4
+                ],
+                "map": {}
+              },
+              {
+                "chunkId": "65e1983aa660d35a24cc0a17",
+                "type": "web",
+                "category": "action",
+                "definitionId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
+                "nodeId": "16ae668b-3c8a-517c-b058-6b19dc86c069",
+                "key": "set_in_page_value",
+                "label": "Set In Page Value",
+                "name": "Set In Page Value",
+                "inputs": [
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "Persistent",
+                        "value": "Persistent"
+                      },
+                      {
+                        "label": "Session",
+                        "value": "Session"
+                      },
+                      {
+                        "label": "Temporary",
+                        "value": "Temporary"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "storage",
+                    "label": "Storage",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "key",
+                    "label": "Key",
+                    "type": "IPV"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  },
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "String",
+                        "value": "String"
+                      },
+                      {
+                        "label": "Number",
+                        "value": "Number"
+                      },
+                      {
+                        "label": "Boolean",
+                        "value": "Boolean"
+                      },
+                      {
+                        "label": "List",
+                        "value": "Array"
+                      },
+                      {
+                        "label": "Any",
+                        "value": "Any"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "type",
+                    "label": "Type",
+                    "type": "String"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "storage": "Session",
+                  "key": "pt_armed",
+                  "value": "$$personId@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiYjhhNzMwZDQtOGQ4Ny00ODEwLWFmMTktMzNjZDEwM2RiMDU5Iiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJwZXJzb25JZCIsImtpbmQiOiJTdHJpbmciLCJ0YWJsZU5hbWUiOiJMZWFkZXJib2FyZCIsInN1YmNoaXAiOiIifQ==:personId$$",
+                  "type": "String"
+                },
+                "position": [
+                  14,
+                  4
+                ]
+              },
+              {
+                "chunkId": "65defdd1ea03e9213deb23c0",
+                "type": "web",
+                "category": "action",
+                "definitionId": "54751c64-6f6b-4c58-aaaa-d8d677d7feba",
+                "nodeId": "9ed82564-c6a5-5def-bf8b-42234286a4b4",
+                "key": "delay",
+                "label": "Delay",
+                "name": "Delay",
+                "inputs": [
+                  {
+                    "required": false,
+                    "helperText": "Delay in milliseconds",
+                    "skipEvaluation": false,
+                    "key": "delay",
+                    "label": "Delay",
+                    "type": "Number"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "delay": 4000
+                },
+                "position": [
+                  20,
+                  4
+                ]
+              },
+              {
+                "category": "exclusive",
+                "nodeId": "08aeb8bf-0a89-548b-ac84-8808f7491cc1",
+                "key": "exclusive",
+                "label": "Exclusive",
+                "name": "Check",
+                "position": [
+                  26,
+                  4
+                ],
+                "map": {}
+              },
+              {
+                "chunkId": "65e1983aa660d35a24cc0a17",
+                "type": "web",
+                "category": "action",
+                "definitionId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
+                "nodeId": "4e981ebc-d4f9-54c5-b674-c4d70aa81c8b",
+                "key": "set_in_page_value",
+                "label": "Set In Page Value",
+                "name": "Set In Page Value",
+                "inputs": [
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "Persistent",
+                        "value": "Persistent"
+                      },
+                      {
+                        "label": "Session",
+                        "value": "Session"
+                      },
+                      {
+                        "label": "Temporary",
+                        "value": "Temporary"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "storage",
+                    "label": "Storage",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "key",
+                    "label": "Key",
+                    "type": "IPV"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  },
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "String",
+                        "value": "String"
+                      },
+                      {
+                        "label": "Number",
+                        "value": "Number"
+                      },
+                      {
+                        "label": "Boolean",
+                        "value": "Boolean"
+                      },
+                      {
+                        "label": "List",
+                        "value": "Array"
+                      },
+                      {
+                        "label": "Any",
+                        "value": "Any"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "type",
+                    "label": "Type",
+                    "type": "String"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "storage": "Session",
+                  "key": "pt_armed",
+                  "value": "",
+                  "type": "String"
+                },
+                "position": [
+                  32,
+                  4
+                ]
+              }
+            ],
+            "links": [
+              {
+                "id": "5e2cfbbf-1662-58e4-b0f6-7717ba6fe443",
+                "from": "819cf0a3-2807-5e45-afeb-0cd7b5edbbef",
+                "to": "060a6d5d-a3be-59cc-8088-1dbe03915271"
+              },
+              {
+                "id": "c014711c-b834-51d0-b80b-b2f2be5a815f",
+                "from": "060a6d5d-a3be-59cc-8088-1dbe03915271",
+                "to": "16ae668b-3c8a-517c-b058-6b19dc86c069",
+                "condition": "\u0027$$personId@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiYjhhNzMwZDQtOGQ4Ny00ODEwLWFmMTktMzNjZDEwM2RiMDU5Iiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJwZXJzb25JZCIsImtpbmQiOiJTdHJpbmciLCJ0YWJsZU5hbWUiOiJMZWFkZXJib2FyZCIsInN1YmNoaXAiOiIifQ==:personId$$\u0027 !== \u0027\u0027"
+              },
+              {
+                "id": "c0605573-6252-58da-b3b2-9860c1a2ecdb",
+                "from": "16ae668b-3c8a-517c-b058-6b19dc86c069",
+                "to": "9ed82564-c6a5-5def-bf8b-42234286a4b4"
+              },
+              {
+                "id": "3e22a654-55de-5969-ac17-17448adb6cdc",
+                "from": "9ed82564-c6a5-5def-bf8b-42234286a4b4",
+                "to": "08aeb8bf-0a89-548b-ac84-8808f7491cc1"
+              },
+              {
+                "id": "8182a928-6dd1-5676-93bd-4993e8177bd3",
+                "from": "08aeb8bf-0a89-548b-ac84-8808f7491cc1",
+                "to": "4e981ebc-d4f9-54c5-b674-c4d70aa81c8b",
+                "condition": "\u0027$$pt_armed@eyJ0eXBlIjoiaW5QYWdlVmFsdWUiLCJrZXkiOiJwdF9hcm1lZCIsInN0b3JhZ2UiOiJTZXNzaW9uIn0=:pt_armed$$\u0027 === \u0027$$personId@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiYjhhNzMwZDQtOGQ4Ny00ODEwLWFmMTktMzNjZDEwM2RiMDU5Iiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJwZXJzb25JZCIsImtpbmQiOiJTdHJpbmciLCJ0YWJsZU5hbWUiOiJMZWFkZXJib2FyZCIsInN1YmNoaXAiOiIifQ==:personId$$\u0027"
+              }
+            ]
+          },
+          "id": "fc7fa341-bc7b-5299-9edd-7f2f4cf0f76c",
+          "name": "Remove button",
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": "Remove"
+              }
+            ],
+            "color": "inherit",
+            "variant": "text",
+            "openModal": false,
+            "fullWidth": false,
+            "size": "small",
+            "disableElevation": true,
+            "square": false,
+            "eventListenerName": "fc7fa341-bc7b-5299-9edd-7f2f4cf0f76c_toggleDisabled",
+            "disabled": false,
+            "invertDisabledVal": false
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-link"
+            ]
+          }
+        },
+        "67ae5892-d8c0-5970-b953-c570e26c7a68": {
+          "definitionId": "360bbd49-b840-46f6-a2b9-347a953cb6cf",
+          "id": "67ae5892-d8c0-5970-b953-c570e26c7a68",
+          "name": "Remove idle?",
+          "options": {
+            "condition": [
+              {
+                "kind": "text",
+                "text": "\u0027"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "inPageValue",
+                  "key": "pt_armed",
+                  "storage": "Session"
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0027 !== \u0027"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "context",
+                  "sourceId": "b8a730d4-8d87-4810-af19-33cd103db059",
+                  "sourceType": "tableV3",
+                  "key": "personId",
+                  "kind": "String",
+                  "tableName": "Leaderboard",
+                  "subchip": ""
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0027"
+              }
+            ],
+            "displayOnError": false
+          },
+          "slots": {
+            "root": [
+              "fc7fa341-bc7b-5299-9edd-7f2f4cf0f76c"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "8eb40c7c-39c5-5050-a763-45b18017057e": {
+          "definitionId": "04d449e8-2206-4659-8337-40c3192f2be9",
+          "events": {
+            "nodes": [
+              {
+                "category": "event",
+                "nodeId": "f547235f-1952-5c1c-bcad-d070692c81ab",
+                "key": "onClick",
+                "label": "Click",
+                "name": "Click",
+                "position": [
+                  2,
+                  4
+                ],
+                "outputs": [],
+                "map": {}
+              },
+              {
+                "category": "exclusive",
+                "nodeId": "ede033b7-0a17-5840-9ebe-b19f692e178d",
+                "key": "exclusive",
+                "label": "Exclusive",
+                "name": "Check",
+                "position": [
+                  8,
+                  4
+                ],
+                "map": {}
+              },
+              {
+                "chunkId": "6916010983242d9480bdba1e",
+                "type": "web",
+                "category": "action",
+                "definitionId": "f5371ec5-484b-4ab9-a4b8-5f4c5b505a9f",
+                "nodeId": "a4de5ab0-8fd3-5df7-b365-d5698f59b407",
+                "key": "delete_table_rows_by_query",
+                "label": "Delete Table Rows By Query",
+                "name": "Delete Table Rows By Query",
+                "inputs": [
+                  {
+                    "required": true,
+                    "skipEvaluation": true,
+                    "key": "table",
+                    "label": "Table",
+                    "type": "Table"
+                  },
+                  {
+                    "required": true,
+                    "skipEvaluation": false,
+                    "key": "query",
+                    "label": "Query",
+                    "type": "Query"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "table": "$$Pints@eyJ0eXBlIjoidGFibGVWMyIsImRhdGFTdG9yZUlkIjoiMjZhNDY3MzYtMzNlYi00NTMzLTljZGEtZDZkZjgwYTA1NzdhIiwiaWQiOiIwMWEyNjFjZC0wZDZkLTcxMWQtOGY5Mi0zMjBjNDI4MmVjYmQiLCJuYW1lIjoiUGludHMiLCJxdWVyeSI6W10sImlzVmlldyI6ZmFsc2V9:Pints$$",
+                  "query": [
+                    {
+                      "field": "personId",
+                      "operator": "=",
+                      "value": "$$personId@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiYjhhNzMwZDQtOGQ4Ny00ODEwLWFmMTktMzNjZDEwM2RiMDU5Iiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJwZXJzb25JZCIsImtpbmQiOiJTdHJpbmciLCJ0YWJsZU5hbWUiOiJMZWFkZXJib2FyZCIsInN1YmNoaXAiOiIifQ==:personId$$",
+                      "caseSensitive": false
+                    }
+                  ]
+                },
+                "position": [
+                  14,
+                  4
+                ]
+              },
+              {
+                "chunkId": "6916010983242d9480bdba1e",
+                "type": "web",
+                "category": "action",
+                "definitionId": "f5371ec5-484b-4ab9-a4b8-5f4c5b505a9f",
+                "nodeId": "ccdf30a6-c95d-5430-87bf-c48e45fa08a0",
+                "key": "delete_table_rows_by_query",
+                "label": "Delete Table Rows By Query",
+                "name": "Delete Table Rows By Query",
+                "inputs": [
+                  {
+                    "required": true,
+                    "skipEvaluation": true,
+                    "key": "table",
+                    "label": "Table",
+                    "type": "Table"
+                  },
+                  {
+                    "required": true,
+                    "skipEvaluation": false,
+                    "key": "query",
+                    "label": "Query",
+                    "type": "Query"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "table": "$$People@eyJ0eXBlIjoidGFibGVWMyIsImRhdGFTdG9yZUlkIjoiMjZhNDY3MzYtMzNlYi00NTMzLTljZGEtZDZkZjgwYTA1NzdhIiwiaWQiOiIwMWEyNjFjYy1mYWUzLTc2NDItYThhNS04YTdkYWZhZjM3M2QiLCJuYW1lIjoiUGVvcGxlIiwicXVlcnkiOltdLCJpc1ZpZXciOmZhbHNlfQ==:People$$",
+                  "query": [
+                    {
+                      "field": "id",
+                      "operator": "=",
+                      "value": "$$personId@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiYjhhNzMwZDQtOGQ4Ny00ODEwLWFmMTktMzNjZDEwM2RiMDU5Iiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJwZXJzb25JZCIsImtpbmQiOiJTdHJpbmciLCJ0YWJsZU5hbWUiOiJMZWFkZXJib2FyZCIsInN1YmNoaXAiOiIifQ==:personId$$",
+                      "caseSensitive": false
+                    }
+                  ]
+                },
+                "position": [
+                  20,
+                  4
+                ]
+              },
+              {
+                "chunkId": "65e1983aa660d35a24cc0a17",
+                "type": "web",
+                "category": "action",
+                "definitionId": "3fd837b9-083d-43c4-9288-f9db31fb3866",
+                "nodeId": "c6c76e25-42bc-59ec-a7d8-6160329d207c",
+                "key": "set_in_page_value",
+                "label": "Set In Page Value",
+                "name": "Set In Page Value",
+                "inputs": [
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "Persistent",
+                        "value": "Persistent"
+                      },
+                      {
+                        "label": "Session",
+                        "value": "Session"
+                      },
+                      {
+                        "label": "Temporary",
+                        "value": "Temporary"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "storage",
+                    "label": "Storage",
+                    "type": "String"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "key",
+                    "label": "Key",
+                    "type": "IPV"
+                  },
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "value",
+                    "label": "Value",
+                    "type": "Any"
+                  },
+                  {
+                    "required": false,
+                    "options": [
+                      {
+                        "label": "String",
+                        "value": "String"
+                      },
+                      {
+                        "label": "Number",
+                        "value": "Number"
+                      },
+                      {
+                        "label": "Boolean",
+                        "value": "Boolean"
+                      },
+                      {
+                        "label": "List",
+                        "value": "Array"
+                      },
+                      {
+                        "label": "Any",
+                        "value": "Any"
+                      }
+                    ],
+                    "skipEvaluation": false,
+                    "key": "type",
+                    "label": "Type",
+                    "type": "String"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "storage": "Session",
+                  "key": "pt_armed",
+                  "value": "",
+                  "type": "String"
+                },
+                "position": [
+                  26,
+                  4
+                ]
+              },
+              {
+                "chunkId": "65e1c635a660d35a24cc0a49",
+                "type": "web",
+                "category": "action",
+                "definitionId": "bef0ca15-d96e-4fc0-9633-88b0e0b343b0",
+                "nodeId": "d35036c5-3730-534a-aaa5-397db62810c8",
+                "key": "refresh_datachip",
+                "label": "Refresh datachip",
+                "name": "Refresh datachip",
+                "inputs": [
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "property",
+                    "label": "Property",
+                    "type": "GetComponentProperty"
+                  },
+                  {
+                    "required": false,
+                    "helperText": "Ignore filters and other metadata when matching datachips. Useful when components update datachips dynamically (eg Dynamic Data Wrapper)",
+                    "skipEvaluation": false,
+                    "key": "fuzzy",
+                    "label": "Ignore filters",
+                    "type": "Boolean"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "property": {
+                    "componentName": "Leaderboard list",
+                    "path": "dataSource",
+                    "value": "94eb9dda-4769-50dc-a2a0-8ee302341f1a"
+                  },
+                  "fuzzy": true
+                },
+                "position": [
+                  32,
+                  4
+                ]
+              },
+              {
+                "chunkId": "65e1c635a660d35a24cc0a49",
+                "type": "web",
+                "category": "action",
+                "definitionId": "bef0ca15-d96e-4fc0-9633-88b0e0b343b0",
+                "nodeId": "14c9b886-f772-5f54-a203-c9a744749aaf",
+                "key": "refresh_datachip",
+                "label": "Refresh datachip",
+                "name": "Refresh datachip",
+                "inputs": [
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "property",
+                    "label": "Property",
+                    "type": "GetComponentProperty"
+                  },
+                  {
+                    "required": false,
+                    "helperText": "Ignore filters and other metadata when matching datachips. Useful when components update datachips dynamically (eg Dynamic Data Wrapper)",
+                    "skipEvaluation": false,
+                    "key": "fuzzy",
+                    "label": "Ignore filters",
+                    "type": "Boolean"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "property": {
+                    "componentName": "Scoreboard data",
+                    "path": "dataSource",
+                    "value": "5c4d4617-7ee0-576c-9aad-61ebebcb84af"
+                  },
+                  "fuzzy": true
+                },
+                "position": [
+                  38,
+                  4
+                ]
+              },
+              {
+                "chunkId": "65e1c635a660d35a24cc0a49",
+                "type": "web",
+                "category": "action",
+                "definitionId": "bef0ca15-d96e-4fc0-9633-88b0e0b343b0",
+                "nodeId": "6f9f6bc0-4651-519f-88a3-f161c671bc02",
+                "key": "refresh_datachip",
+                "label": "Refresh datachip",
+                "name": "Refresh datachip",
+                "inputs": [
+                  {
+                    "required": false,
+                    "skipEvaluation": false,
+                    "key": "property",
+                    "label": "Property",
+                    "type": "GetComponentProperty"
+                  },
+                  {
+                    "required": false,
+                    "helperText": "Ignore filters and other metadata when matching datachips. Useful when components update datachips dynamically (eg Dynamic Data Wrapper)",
+                    "skipEvaluation": false,
+                    "key": "fuzzy",
+                    "label": "Ignore filters",
+                    "type": "Boolean"
+                  }
+                ],
+                "outputs": null,
+                "map": {
+                  "property": {
+                    "componentName": "Empty state data",
+                    "path": "dataSource",
+                    "value": "d0a82ebc-4121-5d24-b38e-0b55b9da3ea6"
+                  },
+                  "fuzzy": true
+                },
+                "position": [
+                  44,
+                  4
+                ]
+              }
+            ],
+            "links": [
+              {
+                "id": "a9b69fdb-a00c-5e1b-8366-4b4e08dc5eaa",
+                "from": "f547235f-1952-5c1c-bcad-d070692c81ab",
+                "to": "ede033b7-0a17-5840-9ebe-b19f692e178d"
+              },
+              {
+                "id": "a8f84d2d-4ef3-511b-ada4-22a110b60e12",
+                "from": "ede033b7-0a17-5840-9ebe-b19f692e178d",
+                "to": "a4de5ab0-8fd3-5df7-b365-d5698f59b407",
+                "condition": "\u0027$$personId@eyJ0eXBlIjoiY29udGV4dCIsInNvdXJjZUlkIjoiYjhhNzMwZDQtOGQ4Ny00ODEwLWFmMTktMzNjZDEwM2RiMDU5Iiwic291cmNlVHlwZSI6InRhYmxlVjMiLCJrZXkiOiJwZXJzb25JZCIsImtpbmQiOiJTdHJpbmciLCJ0YWJsZU5hbWUiOiJMZWFkZXJib2FyZCIsInN1YmNoaXAiOiIifQ==:personId$$\u0027 !== \u0027\u0027"
+              },
+              {
+                "id": "21b54e34-665f-5575-af61-81c8c0857bb2",
+                "from": "a4de5ab0-8fd3-5df7-b365-d5698f59b407",
+                "to": "ccdf30a6-c95d-5430-87bf-c48e45fa08a0"
+              },
+              {
+                "id": "069326ba-9067-53d0-89bf-be110ad8e191",
+                "from": "ccdf30a6-c95d-5430-87bf-c48e45fa08a0",
+                "to": "c6c76e25-42bc-59ec-a7d8-6160329d207c"
+              },
+              {
+                "id": "7f599867-9a53-5aa9-8ce3-139589413480",
+                "from": "c6c76e25-42bc-59ec-a7d8-6160329d207c",
+                "to": "d35036c5-3730-534a-aaa5-397db62810c8"
+              },
+              {
+                "id": "f5a0b2fb-e1fc-5ecf-8c12-2dfb40ad9c01",
+                "from": "d35036c5-3730-534a-aaa5-397db62810c8",
+                "to": "14c9b886-f772-5f54-a203-c9a744749aaf"
+              },
+              {
+                "id": "638ba888-e014-5202-9d09-ad9eeac081ea",
+                "from": "14c9b886-f772-5f54-a203-c9a744749aaf",
+                "to": "6f9f6bc0-4651-519f-88a3-f161c671bc02"
+              }
+            ]
+          },
+          "id": "8eb40c7c-39c5-5050-a763-45b18017057e",
+          "name": "Remove confirm button",
+          "options": {
+            "label": [
+              {
+                "kind": "text",
+                "text": "Tap again to remove "
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "context",
+                  "sourceId": "b8a730d4-8d87-4810-af19-33cd103db059",
+                  "sourceType": "tableV3",
+                  "key": "name",
+                  "kind": "String",
+                  "tableName": "Leaderboard",
+                  "subchip": ""
+                }
+              }
+            ],
+            "color": "inherit",
+            "variant": "text",
+            "openModal": false,
+            "fullWidth": false,
+            "size": "small",
+            "disableElevation": true,
+            "square": false,
+            "eventListenerName": "8eb40c7c-39c5-5050-a763-45b18017057e_toggleDisabled",
+            "disabled": false,
+            "invertDisabledVal": false
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-link",
+              "pt-sure"
+            ]
+          }
+        },
+        "226e490e-3328-59b0-85b8-bde7e61f7210": {
+          "definitionId": "360bbd49-b840-46f6-a2b9-347a953cb6cf",
+          "id": "226e490e-3328-59b0-85b8-bde7e61f7210",
+          "name": "Remove armed?",
+          "options": {
+            "condition": [
+              {
+                "kind": "text",
+                "text": "\u0027"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "inPageValue",
+                  "key": "pt_armed",
+                  "storage": "Session"
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0027 === \u0027"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "context",
+                  "sourceId": "b8a730d4-8d87-4810-af19-33cd103db059",
+                  "sourceType": "tableV3",
+                  "key": "personId",
+                  "kind": "String",
+                  "tableName": "Leaderboard",
+                  "subchip": ""
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0027"
+              }
+            ],
+            "displayOnError": false
+          },
+          "slots": {
+            "root": [
+              "8eb40c7c-39c5-5050-a763-45b18017057e"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "883be3b4-530b-5556-923c-0fc9490a8b24": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "883be3b4-530b-5556-923c-0fc9490a8b24",
+          "name": "Tools",
+          "options": {
+            "spaceBetween": 4.0,
+            "align": "center",
+            "justify": "start",
+            "direction": 0,
+            "wrap": "wrap"
+          },
+          "slots": {
+            "root": [
+              "6535ad7d-5859-5521-88cf-89efedce248c",
+              "a7a6795a-e072-593b-bf09-253254afaf78",
+              "67ae5892-d8c0-5970-b953-c570e26c7a68",
+              "226e490e-3328-59b0-85b8-bde7e61f7210"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-tools"
+            ]
+          }
+        },
+        "5cf1badd-fa6d-5bd2-9da2-4c6fcd04edee": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "5cf1badd-fa6d-5bd2-9da2-4c6fcd04edee",
+          "name": "Drinker card",
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 0,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "96db9674-8a72-580a-be01-29145ff35eab",
+              "5a201d98-fb26-5201-a965-f06efdcebe20",
+              "57523932-1dd2-5ae2-90cc-c6be98ba4081",
+              "d7056010-ef1a-5020-a1c9-0f43630bfc52",
+              "883be3b4-530b-5556-923c-0fc9490a8b24"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-card"
+            ]
+          }
+        },
+        "94eb9dda-4769-50dc-a2a0-8ee302341f1a": {
+          "definitionId": "0579aaff-8a98-477c-99b9-8e7b385d486f",
+          "id": "94eb9dda-4769-50dc-a2a0-8ee302341f1a",
+          "name": "Leaderboard list",
+          "options": {
+            "dataSource": {
+              "type": "tableV3",
+              "dataStoreId": "26a46736-33eb-4533-9cda-d6df80a0577a",
+              "id": "b8a730d4-8d87-4810-af19-33cd103db059",
+              "name": "Leaderboard",
+              "query": [],
+              "limit": 500,
+              "offset": 0,
+              "isView": true,
+              "subscribeToChanges": true,
+              "orderColumn": "sortKey",
+              "orderBy": "desc"
+            },
+            "emptyText": "",
+            "display": "block",
+            "columns": {
+              "xs": 12
+            },
+            "justify": "flex-start",
+            "spacing": 0,
+            "sortContent": false,
+            "hideSort": true,
+            "filterContent": false,
+            "unfilteredLabel": "All",
+            "hideFilter": true,
+            "initialFilter": "",
+            "allowedSortAndFilterOptions": [],
+            "pagination": false,
+            "pagColor": "primary",
+            "pagVariant": "text",
+            "pagSize": "medium",
+            "pagShape": "round",
+            "pagSiblingCount": 1,
+            "pagShowFirstLastButtons": false,
+            "pagBoundaryCount": 1,
+            "pagHideNextPrev": false,
+            "pagItemsPerPage": 10,
+            "pagPosition": "center",
+            "pagShowItemsPerPageSelector": false,
+            "pagItemsPerPageSelectorOptions": "",
+            "showPageLabel": false,
+            "sortSearchFilterBarPosition": "flex-end",
+            "searchContent": false,
+            "sortFilterButtonColor": "primary",
+            "remoteData": false,
+            "eventListenerFilterName": "94eb9dda-4769-50dc-a2a0-8ee302341f1a_filter",
+            "eventListenerSortName": "94eb9dda-4769-50dc-a2a0-8ee302341f1a_sort",
+            "eventListenerSearchName": "94eb9dda-4769-50dc-a2a0-8ee302341f1a_search",
+            "virtualisation": false,
+            "allowDynamicHeight": false,
+            "direction": "row",
+            "alignment": "flex-start"
+          },
+          "slots": {
+            "template": [
+              "5cf1badd-fa6d-5bd2-9da2-4c6fcd04edee"
+            ],
+            "root": []
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-list"
+            ]
+          }
+        },
+        "71da507e-0964-5420-9c9f-533906a3778b": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "71da507e-0964-5420-9c9f-533906a3778b",
+          "name": "Empty title",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022Nobody on the nice list yet\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 27, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_18px\u0022}], \u0022entityRanges\u0022: [], \u0022data\u0022: {}}], \u0022entityMap\u0022: {}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "71da507e-0964-5420-9c9f-533906a3778b_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-empty-title"
+            ]
+          }
+        },
+        "a3113847-cf7e-5352-ba2d-4cc48b2e787f": {
+          "definitionId": "2a5d602c-9258-4428-8c18-203f9185d7ce",
+          "id": "a3113847-cf7e-5352-ba2d-4cc48b2e787f",
+          "name": "Empty text",
+          "options": {
+            "value": {
+              "model": "{\u0022blocks\u0022: [{\u0022key\u0022: \u0022b0\u0022, \u0022text\u0022: \u0022Add the first drinker above, then tap their button each time they finish a pint.\u0022, \u0022type\u0022: \u0022unstyled\u0022, \u0022depth\u0022: 0, \u0022inlineStyleRanges\u0022: [{\u0022offset\u0022: 0, \u0022length\u0022: 80, \u0022style\u0022: \u0022CUSTOM_FONT_SIZE_16px\u0022}], \u0022entityRanges\u0022: [], \u0022data\u0022: {}}], \u0022entityMap\u0022: {}}",
+              "fonts": []
+            },
+            "maxWidth": "",
+            "minWidth": "",
+            "palette": {
+              "name": "toca",
+              "colours": [
+                "#ffffff",
+                "#dcdcdc",
+                "#bbbbbb",
+                "#707070",
+                "#e91e63",
+                "#470e3b",
+                "#ad1457",
+                "#682e40",
+                "#880e4f",
+                "#1565C0",
+                "#6a1b9a",
+                "#551046"
+              ]
+            },
+            "eventListenerName": "a3113847-cf7e-5352-ba2d-4cc48b2e787f_setValue"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-muted"
+            ]
+          }
+        },
+        "cf68d911-0b82-5b10-9b36-4e5c1be1a165": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "cf68d911-0b82-5b10-9b36-4e5c1be1a165",
+          "name": "Empty box",
+          "options": {
+            "spaceBetween": 1.0,
+            "align": "center",
+            "justify": "start",
+            "direction": 1,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "71da507e-0964-5420-9c9f-533906a3778b",
+              "a3113847-cf7e-5352-ba2d-4cc48b2e787f"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-empty"
+            ]
+          }
+        },
+        "724e4f0d-519c-5b68-a378-a299de2c32ae": {
+          "definitionId": "360bbd49-b840-46f6-a2b9-347a953cb6cf",
+          "id": "724e4f0d-519c-5b68-a378-a299de2c32ae",
+          "name": "Nobody yet?",
+          "options": {
+            "condition": [
+              {
+                "kind": "text",
+                "text": "Number(\u0027"
+              },
+              {
+                "kind": "chip",
+                "chip": {
+                  "type": "context",
+                  "sourceId": "5cadb2d9-2d3c-498b-b464-8f9eff8c5dd5",
+                  "sourceType": "tableV3",
+                  "key": "drinkers",
+                  "kind": "String",
+                  "tableName": "Totals",
+                  "subchip": ""
+                }
+              },
+              {
+                "kind": "text",
+                "text": "\u0027 || 0) === 0"
+              }
+            ],
+            "displayOnError": false
+          },
+          "slots": {
+            "root": [
+              "cf68d911-0b82-5b10-9b36-4e5c1be1a165"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "d0a82ebc-4121-5d24-b38e-0b55b9da3ea6": {
+          "definitionId": "0579aaff-8a98-477c-99b9-8e7b385d486f",
+          "id": "d0a82ebc-4121-5d24-b38e-0b55b9da3ea6",
+          "name": "Empty state data",
+          "options": {
+            "dataSource": {
+              "type": "tableV3",
+              "dataStoreId": "26a46736-33eb-4533-9cda-d6df80a0577a",
+              "id": "5cadb2d9-2d3c-498b-b464-8f9eff8c5dd5",
+              "name": "Totals",
+              "query": [],
+              "limit": 1,
+              "offset": 0,
+              "isView": true,
+              "subscribeToChanges": true
+            },
+            "emptyText": "",
+            "display": "block",
+            "columns": {
+              "xs": 12
+            },
+            "justify": "flex-start",
+            "spacing": 0,
+            "sortContent": false,
+            "hideSort": true,
+            "filterContent": false,
+            "unfilteredLabel": "All",
+            "hideFilter": true,
+            "initialFilter": "",
+            "allowedSortAndFilterOptions": [],
+            "pagination": false,
+            "pagColor": "primary",
+            "pagVariant": "text",
+            "pagSize": "medium",
+            "pagShape": "round",
+            "pagSiblingCount": 1,
+            "pagShowFirstLastButtons": false,
+            "pagBoundaryCount": 1,
+            "pagHideNextPrev": false,
+            "pagItemsPerPage": 10,
+            "pagPosition": "center",
+            "pagShowItemsPerPageSelector": false,
+            "pagItemsPerPageSelectorOptions": "",
+            "showPageLabel": false,
+            "sortSearchFilterBarPosition": "flex-end",
+            "searchContent": false,
+            "sortFilterButtonColor": "primary",
+            "remoteData": false,
+            "eventListenerFilterName": "d0a82ebc-4121-5d24-b38e-0b55b9da3ea6_filter",
+            "eventListenerSortName": "d0a82ebc-4121-5d24-b38e-0b55b9da3ea6_sort",
+            "eventListenerSearchName": "d0a82ebc-4121-5d24-b38e-0b55b9da3ea6_search",
+            "virtualisation": false,
+            "allowDynamicHeight": false,
+            "direction": "row",
+            "alignment": "flex-start"
+          },
+          "slots": {
+            "template": [
+              "724e4f0d-519c-5b68-a378-a299de2c32ae"
+            ],
+            "root": []
+          },
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "dcfbe7d4-1475-577f-9bd3-1b89c23a6a43": {
+          "definitionId": "e7abd515-c6af-40e6-8572-2e1e253c3861",
+          "id": "dcfbe7d4-1475-577f-9bd3-1b89c23a6a43",
+          "name": "Log out button",
+          "options": {
+            "label": "Log out",
+            "color": "inherit",
+            "size": "small",
+            "variant": "text",
+            "disableElevation": true,
+            "square": false,
+            "fullWidth": false,
+            "choseRedirect": true,
+            "pageId": "ebd1000c-1b65-4204-bbb6-61acfa2c10a9"
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-link"
+            ]
+          }
+        },
+        "fefd4008-b020-5c81-b211-6a7d9f0f8777": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "fefd4008-b020-5c81-b211-6a7d9f0f8777",
+          "name": "Footer",
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "center",
+            "direction": 0,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "dcfbe7d4-1475-577f-9bd3-1b89c23a6a43"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-footer"
+            ]
+          }
+        },
+        "a710e845-5d4b-5078-b72e-59f690507d9d": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "a710e845-5d4b-5078-b72e-59f690507d9d",
+          "name": "Main column",
+          "options": {
+            "spaceBetween": 5.0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "684bbf56-33f9-59b8-a23b-460118ad3f1f",
+              "5c4d4617-7ee0-576c-9aad-61ebebcb84af",
+              "7067d64b-7c3a-5b68-b6d8-31e829c82944",
+              "0ed7ecab-ed82-59f3-b065-2b2a74e1968f",
+              "9ec001b7-d1e6-51b8-b1d7-c590e49473c6",
+              "94eb9dda-4769-50dc-a2a0-8ee302341f1a",
+              "d0a82ebc-4121-5d24-b38e-0b55b9da3ea6",
+              "fefd4008-b020-5c81-b211-6a7d9f0f8777"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-main"
+            ]
+          },
+          "style": {
+            "alignSelf": "center",
+            "maxWidth": "560px",
+            "width": "100%"
+          }
+        },
+        "aac092cb-f22a-55ff-9bdf-e6ff6f027e07": {
+          "definitionId": "bfe7302b-0d4e-4d10-8ed2-6910e92f27ba",
+          "id": "aac092cb-f22a-55ff-9bdf-e6ff6f027e07",
+          "name": "Snow",
+          "options": {
+            "effect": "snow",
+            "intensity": "medium",
+            "enabled": true
+          },
+          "slots": {},
+          "slotProps": {},
+          "classes": {
+            "root": []
+          }
+        },
+        "0587afe8-fcb1-5e13-8300-3f98fe5d2634": {
+          "definitionId": "c86e9279-7213-4e99-9646-c65f9c98b9ca",
+          "id": "0587afe8-fcb1-5e13-8300-3f98fe5d2634",
+          "name": "Page",
+          "options": {
+            "spaceBetween": 0,
+            "align": "stretch",
+            "justify": "start",
+            "direction": 1,
+            "wrap": "nowrap"
+          },
+          "slots": {
+            "root": [
+              "8162e487-42c8-5791-bb6a-f1b3a7ad0043",
+              "aac092cb-f22a-55ff-9bdf-e6ff6f027e07",
+              "7c3ad485-b308-59b8-a783-b50f3018c946",
+              "a710e845-5d4b-5078-b72e-59f690507d9d"
+            ]
+          },
+          "slotProps": {},
+          "classes": {
+            "root": [
+              "pt-app"
+            ]
+          },
+          "style": {
+            "minHeight": "100vh",
+            "width": "100%"
+          }
+        }
+      },
+      "viewports": {
+        "414": [],
+        "768": [],
+        "1280": [],
+        "1440": []
+      }
+    },
+    "parameters": [],
+    "deleted": false,
+    "version": "0.0.0",
+    "workspaceId": "6190c860-3f0b-4a7b-a53d-4a295670a753",
+    "resourceId": "52aedc44-1bcd-44fd-bc69-d7ffb7a015c6",
+    "name": "Home"
+  }
+}

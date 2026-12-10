@@ -1,0 +1,13 @@
+{
+  "datastoreId": "26a46736-33eb-4533-9cda-d6df80a0577a",
+  "uuid": "01a261d2-5c61-7418-985b-e398e99030f9",
+  "key": "Totals",
+  "type": "View",
+  "view": {
+    "uuid": "5cadb2d9-2d3c-498b-b464-8f9eff8c5dd5",
+    "name": "Totals",
+    "tableId": "01a261cc-fae3-7642-a8a5-8a7dafaf373d",
+    "groupBy": null,
+    "having": null
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "person",
+  "columns": {
+    "person": "Ascending"
+  },
+  "unique": false,
+  "type": "BTree"
+}

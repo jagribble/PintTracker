@@ -1,0 +1,8 @@
+{
+  "after": "glasses",
+  "column": {
+    "name": "sortKey",
+    "value": "CONCAT(LPAD(COUNT($$01a261cd-0d6d-711d-8f92-320c4282ecbd.id$$), 6, \u00270\u0027), \u0027-\u0027, 99999999999999 - CAST(DATE_FORMAT($$01a261cc-fae3-7642-a8a5-8a7dafaf373d.created$$, \u0027%Y%m%d%H%i%s\u0027) AS UNSIGNED))",
+    "label": "Sort key"
+  }
+}
