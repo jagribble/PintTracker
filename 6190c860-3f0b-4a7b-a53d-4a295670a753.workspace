@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "id": "6190c860-3f0b-4a7b-a53d-4a295670a753",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "id": "6190c860-3f0b-4a7b-a53d-4a295670a753",
+    "accent": "#c8203a",
+    "route": "christmas-pint-tracker",
+    "description": "Christmas pint tracker app: a live shared leaderboard of pints, with Google sign-in.",
+    "cmsEnabled": false,
+    "versioning": true,
+    "workspaceId": "6190c860-3f0b-4a7b-a53d-4a295670a753",
+    "resourceId": "6190c860-3f0b-4a7b-a53d-4a295670a753",
+    "name": "Christmas Pint Tracker"
+  }
+}
